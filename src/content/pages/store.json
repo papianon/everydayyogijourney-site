@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Store: Coming Soon | Everyday Yogi Journey",
+    "description": "Yoga apparel, accessories and Derek McNulty's book, A Life by Design. The store is coming soon; the book is available now."
+  },
+  "hero": {
+    "eyebrow": "Coming soon",
+    "heading": "The store",
+    "lede": "Yoga apparel, accessories and Derek's book, *A Life by Design*.",
+    "ctas": [
+      {
+        "label": "Get the book now ↗",
+        "href": "link:amazon"
+      },
+      {
+        "label": "Ask a question",
+        "href": "/contact"
+      }
+    ]
+  }
+}

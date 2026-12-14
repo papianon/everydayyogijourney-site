@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Full Workouts: Coming Soon | Everyday Yogi Journey",
+    "description": "Longer yoga sessions for a deeper practice, with guest instructors, special focuses and advanced techniques. Coming soon."
+  },
+  "hero": {
+    "eyebrow": "Coming soon",
+    "heading": "Full workouts",
+    "lede": "Longer sessions for a deeper practice: guest instructors, special focuses and advanced techniques for every level.",
+    "ctas": [
+      {
+        "label": "Tell me when it's ready",
+        "href": "/contact?i=full-workouts"
+      },
+      {
+        "label": "Start the challenge meanwhile",
+        "href": "/90-day-challenge"
+      }
+    ]
+  }
+}

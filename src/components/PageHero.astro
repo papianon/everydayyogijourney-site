@@ -1,0 +1,12 @@
+---
+// The dark gradient hero at the top of every inner page.
+import Rich from "./Rich.astro";
+interface Props { hero: { eyebrow: string; heading: string; lede?: string }; links: Record<string, string>; style?: string; tall?: boolean }
+const { hero, links, style, tall = false } = Astro.props;
+---
+<div class="page-hero" style={tall ? "min-height:76vh;display:flex;align-items:center" + (style ? ";" + style : "") : style}><div class="wrap">
+  <span class="eyebrow">{hero.eyebrow}</span>
+  <h1><Rich text={hero.heading} links={links} /></h1>
+  {hero.lede && <p><Rich text={hero.lede} links={links} /></p>}
+  <slot />
+</div></div>

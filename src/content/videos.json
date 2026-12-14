@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "day-1",
+    "day": 1,
+    "title": "Welcome back/to Yoga",
+    "chapter": 1,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "14:16",
+    "intent": "mind-body-spirit-reset",
+    "yt": {
+      "beach": "UR-TJy2Yb-8",
+      "meadow": "z3ysw68eDNo",
+      "waterfall": "yE_9ulfF29M",
+      "kaleidoscope": "SfDKZBe4vEA"
+    }
+  },
+  {
+    "id": "day-2",
+    "day": 2,
+    "title": "The chosen path",
+    "chapter": 1,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:46",
+    "intent": "you-are-never-stuck",
+    "yt": {
+      "beach": "kNR-uUX6Cq0",
+      "meadow": "m7xjdF8Mne0",
+      "waterfall": "ZKkfSrYKFk4",
+      "kaleidoscope": "zQchtqUYO0E"
+    }
+  },
+  {
+    "id": "day-3",
+    "day": 3,
+    "title": "You are the artist of life",
+    "chapter": 1,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "10:50",
+    "intent": "design-your-life",
+    "yt": {
+      "beach": "XjvnWWOsqgA",
+      "meadow": "VMCExUP1QzA",
+      "waterfall": "g-E2YjObhnI",
+      "kaleidoscope": "nmUmgG1zhv4"
+    }
+  },
+  {
+    "id": "day-4",
+    "day": 4,
+    "title": "Expand your life",
+    "chapter": 2,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "14:22",
+    "intent": "trigger-your-ras",
+    "yt": {
+      "beach": "uM7BIB7MgXE",
+      "meadow": "Rtasbz2te4U",
+      "waterfall": "660hTvp8LsQ",
+      "kaleidoscope": "3ybOjcKuCoU"
+    }
+  },
+  {
+    "id": "day-5",
+    "day": 5,
+    "title": "Learn new things",
+    "chapter": 2,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "13:19",
+    "intent": "new-experiences",
+    "yt": {
+      "beach": "zj84IBeq3xI",
+      "meadow": "fMSpEookzts",
+      "waterfall": "benasrf0dBE",
+      "kaleidoscope": "TQS3l-Ao9Fk"
+    }
+  },
+  {
+    "id": "day-6",
+    "day": 6,
+    "title": "Focus",
+    "chapter": 2,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "12:48",
+    "intent": "perceive-into-reality",
+    "yt": {
+      "beach": "qCzJBexeT5A",
+      "meadow": null,
+      "waterfall": "d3oaLXqf_p0",
+      "kaleidoscope": "PG8Ng9T4wlU"
+    }
+  },
+  {
+    "id": "day-7",
+    "day": 7,
+    "title": "Speak into truth",
+    "chapter": 3,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "16:45",
+    "intent": "words-create-worlds",
+    "yt": {
+      "beach": "EiA4AJnogaQ",
+      "meadow": "Nciv1EcG5d8",
+      "waterfall": "588BcFtY_tw",
+      "kaleidoscope": "92H8T2B1SNk"
+    }
+  },
+  {
+    "id": "day-8",
+    "day": 8,
+    "title": "Words shape reality",
+    "chapter": 3,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "08:56",
+    "intent": "new-words-new-emotions",
+    "yt": {
+      "beach": "bDMqAdMFwMY",
+      "meadow": "Yr8nkAUk16U",
+      "waterfall": "gecnljRu2q0",
+      "kaleidoscope": "J2tK5oy4_nU"
+    }
+  },
+  {
+    "id": "day-9",
+    "day": 9,
+    "title": "New thoughts new pathways",
+    "chapter": 3,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "13:27",
+    "intent": "avoid-negative-thoughts",
+    "yt": {
+      "beach": "l1c6QNgzbhw",
+      "meadow": "EldaFGlFDuw",
+      "waterfall": "sKm0TRZbCSI",
+      "kaleidoscope": "W7QucuMkAe4"
+    }
+  },
+  {
+    "id": "day-10",
+    "day": 10,
+    "title": "Yin and yang",
+    "chapter": 4,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "12:37",
+    "intent": "accept-life-without-categorizing",
+    "yt": {
+      "beach": "g6CrILaf5NU",
+      "meadow": "BZooXZ5u1_M",
+      "waterfall": "dPiYWw3FX00",
+      "kaleidoscope": "zu4XPjSs2oo"
+    }
+  },
+  {
+    "id": "day-11",
+    "day": 11,
+    "title": "Releasing judgement",
+    "chapter": 4,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "14:15",
+    "intent": "find-center",
+    "yt": {
+      "beach": "N-HdkIYHiPw",
+      "meadow": "lnCPT9LE-SA",
+      "waterfall": "9Okr02BimkA",
+      "kaleidoscope": "WTA96yiIP5E"
+    }
+  },
+  {
+    "id": "day-12",
+    "day": 12,
+    "title": "Embracing joy and challenge",
+    "chapter": 4,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "13:24",
+    "intent": "wholeness",
+    "yt": {
+      "beach": "kEAki2oz3dE",
+      "meadow": "2pK4HC7szRw",
+      "waterfall": "lL0hSh5ItXY",
+      "kaleidoscope": "QzZB12vX2Pg"
+    }
+  },
+  {
+    "id": "day-13",
+    "day": 13,
+    "title": "Resist nothing",
+    "chapter": 4,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "12:44",
+    "intent": "emotional-mastery",
+    "yt": {
+      "beach": "u-xHBpP3-BY",
+      "meadow": "_MZ7Ynxa8pc",
+      "waterfall": "QOl9zHB9ak8",
+      "kaleidoscope": "z0wYSbl1lQA"
+    }
+  },
+  {
+    "id": "day-14",
+    "day": 14,
+    "title": "Live in the present",
+    "chapter": 5,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:09",
+    "intent": "present-is-real",
+    "yt": {
+      "beach": "gkK_a-DQegQ",
+      "meadow": "Aq_5NoQtgjw",
+      "waterfall": "MqtXBqJN0yY",
+      "kaleidoscope": "3oTMGwI6x1I"
+    }
+  },
+  {
+    "id": "day-15",
+    "day": 15,
+    "title": "Allow the future to arrive",
+    "chapter": 5,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "13:12",
+    "intent": "life-meets-you",
+    "yt": {
+      "beach": "yjsKifx_9mQ",
+      "meadow": "EeOTbF0C5ME",
+      "waterfall": "0RZLKYi4egs",
+      "kaleidoscope": "9a58wBET_ws"
+    }
+  },
+  {
+    "id": "day-16",
+    "day": 16,
+    "title": "You are exactly where you should be",
+    "chapter": 5,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "10:24",
+    "intent": "accept-the-path",
+    "yt": {
+      "beach": "xZ4Ovu7S7NI",
+      "meadow": "3tzhT4KVXFY",
+      "waterfall": "FJSeGxIpkNY",
+      "kaleidoscope": "rCgDQrP83i0"
+    }
+  },
+  {
+    "id": "day-17",
+    "day": 17,
+    "title": "Enjoy the journey",
+    "chapter": 6,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "09:11",
+    "intent": "journey-teaches",
+    "yt": {
+      "beach": "jDIxHVaqMZQ",
+      "meadow": "QLe6SJbSUnU",
+      "waterfall": "VUccfYTyXN0",
+      "kaleidoscope": "OOdiTGvVbQE"
+    }
+  },
+  {
+    "id": "day-18",
+    "day": 18,
+    "title": "Patience",
+    "chapter": 6,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "12:28",
+    "intent": "find-stillness",
+    "yt": {
+      "beach": "CeJf_NCvQJw",
+      "meadow": "k8JOKdu-MfE",
+      "waterfall": null,
+      "kaleidoscope": "bLwGbb5umnw"
+    }
+  },
+  {
+    "id": "day-19",
+    "day": 19,
+    "title": "Awareness",
+    "chapter": 6,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "16:59",
+    "intent": "awareness-present",
+    "yt": {
+      "beach": "KzntlFilKPw",
+      "meadow": "BZ_BIN8e62E",
+      "waterfall": "_fuFY7x7NRc",
+      "kaleidoscope": "o8e2lscP4sI"
+    }
+  },
+  {
+    "id": "day-20",
+    "day": 20,
+    "title": "Letting go",
+    "chapter": 7,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:18",
+    "intent": "no-expectations",
+    "yt": {
+      "beach": "HNVog_e_NOY",
+      "meadow": "uIwvw_sg0F8",
+      "waterfall": "jCHDYWPINiA",
+      "kaleidoscope": "tMeQGjErPGM"
+    }
+  },
+  {
+    "id": "day-21",
+    "day": 21,
+    "title": "Freedom is surrender practice",
+    "chapter": 7,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "20:14",
+    "intent": "surrender",
+    "yt": {
+      "beach": "pY3e7pZ42wc",
+      "meadow": "SoG5jU0VEIY",
+      "waterfall": null,
+      "kaleidoscope": "o7K7nozxO1E"
+    }
+  },
+  {
+    "id": "day-22",
+    "day": 22,
+    "title": "Pause between attachments",
+    "chapter": 7,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "12:00",
+    "intent": "stillness-practice",
+    "yt": {
+      "beach": "sZXV1BGKdbc",
+      "meadow": "76pK014ntFM",
+      "waterfall": "giETeKrO3DA",
+      "kaleidoscope": "JnwbX2p9EmA"
+    }
+  },
+  {
+    "id": "day-23",
+    "day": 23,
+    "title": "Quit what no longer serves you",
+    "chapter": 8,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "17:30",
+    "intent": "quitting-clarity",
+    "yt": {
+      "beach": "uCsedOhBGjY",
+      "meadow": "9v0K1arOT5A",
+      "waterfall": "431WGAGrUMk",
+      "kaleidoscope": "XPbK_ktqBRo"
+    }
+  },
+  {
+    "id": "day-24",
+    "day": 24,
+    "title": "Accept a forced quitting",
+    "chapter": 8,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "16:22",
+    "intent": "forced-ending",
+    "yt": {
+      "beach": "LjtnSe00wjc",
+      "meadow": "V8fgLPdhl2w",
+      "waterfall": "W3rkIN9SlEA",
+      "kaleidoscope": "JKiGkrpyC2s"
+    }
+  },
+  {
+    "id": "day-25",
+    "day": 25,
+    "title": "Thrive or Survive",
+    "chapter": 8,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "14:19",
+    "intent": "permission-change",
+    "yt": {
+      "beach": "KGRncIuh3i8",
+      "meadow": "rjDZRJwuTdk",
+      "waterfall": "7VlmfhSbivo",
+      "kaleidoscope": "IxupaxChj9U"
+    }
+  },
+  {
+    "id": "day-26",
+    "day": 26,
+    "title": "Understanding intuition",
+    "chapter": 9,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "12:33",
+    "intent": "rediscover-intuition",
+    "yt": {
+      "beach": "73M6hO2loV4",
+      "meadow": "HvlSGr9bFZE",
+      "waterfall": "4dmyqlAmwuQ",
+      "kaleidoscope": "mm3K6bX3sv4"
+    }
+  },
+  {
+    "id": "day-27",
+    "day": 27,
+    "title": "Truth through intuition",
+    "chapter": 9,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "12:59",
+    "intent": "intuition-compass",
+    "yt": {
+      "beach": "x6BcEQ0ef6A",
+      "meadow": "XZFy41jE5nY",
+      "waterfall": "YgarfXLOOhk",
+      "kaleidoscope": "blC7S4jCuHo"
+    }
+  },
+  {
+    "id": "day-28",
+    "day": 28,
+    "title": "Trusting intuition",
+    "chapter": 9,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:41",
+    "intent": "intuition-currents",
+    "yt": {
+      "beach": "Oc5KC30b0rY",
+      "meadow": "HGtQpRYYMnk",
+      "waterfall": "OhVJN6icgrk",
+      "kaleidoscope": "K0LALVeOkjs"
+    }
+  },
+  {
+    "id": "day-29",
+    "day": 29,
+    "title": "The power of rest",
+    "chapter": 10,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "10:52",
+    "intent": "power-rest",
+    "yt": {
+      "beach": "q-07qCsoCOI",
+      "meadow": "EyCw3HcQt44",
+      "waterfall": "ixbaQvBXayE",
+      "kaleidoscope": "gav2f5htheY"
+    }
+  },
+  {
+    "id": "day-30",
+    "day": 30,
+    "title": "Between waking and dreaming",
+    "chapter": 10,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "12:20",
+    "intent": "serenity",
+    "yt": {
+      "beach": "2qRv89DqYZw",
+      "meadow": "MqSsk7feMME",
+      "waterfall": "zLe4l4RUy2g",
+      "kaleidoscope": "d65jeQb6YXQ"
+    }
+  },
+  {
+    "id": "day-31",
+    "day": 31,
+    "title": "Learning though stillness",
+    "chapter": 10,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "19:24",
+    "intent": "permission-rest",
+    "yt": {
+      "beach": "ceiwVJhcpD8",
+      "meadow": "2631N2InKYU",
+      "waterfall": "M9DBEVReK8s",
+      "kaleidoscope": "G1EbuqjhvIY"
+    }
+  },
+  {
+    "id": "day-32",
+    "day": 32,
+    "title": "Vortex awareness",
+    "chapter": 11,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "15:40",
+    "intent": "vortex-vibration",
+    "yt": {
+      "beach": "STuscgMH7lU",
+      "meadow": "ryBP6VQn-4U",
+      "waterfall": "A60ieUXpcSs",
+      "kaleidoscope": "1e0vEAGPOTo"
+    }
+  },
+  {
+    "id": "day-33",
+    "day": 33,
+    "title": "Effecting the vortex",
+    "chapter": 11,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "16:45",
+    "intent": "change-vortex",
+    "yt": {
+      "beach": "2_mt7DVoMeU",
+      "meadow": "_gPwEpT3H4w",
+      "waterfall": "HvTYjS0lb6E",
+      "kaleidoscope": "YlKYtA-SF1w"
+    }
+  },
+  {
+    "id": "day-34",
+    "day": 34,
+    "title": "Fill your vortex",
+    "chapter": 11,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:58",
+    "intent": "expand-vortex",
+    "yt": {
+      "beach": "A2FLgAc-eXM",
+      "meadow": "0yVEHIF9NKY",
+      "waterfall": "AYSM7aXPIfM",
+      "kaleidoscope": "Rc9OOhutH_E"
+    }
+  },
+  {
+    "id": "day-35",
+    "day": 35,
+    "title": "Discover forgiveness",
+    "chapter": 12,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "14:31",
+    "intent": "forgiveness-growth",
+    "yt": {
+      "beach": "cMiYh3pS9KQ",
+      "meadow": "bI9A5-rQtVU",
+      "waterfall": "L230QM1BRjI",
+      "kaleidoscope": "H6J0vEr1zzw"
+    }
+  },
+  {
+    "id": "day-36",
+    "day": 36,
+    "title": "Foregivness becomes compassion",
+    "chapter": 12,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "10:13",
+    "intent": "open-heart",
+    "yt": {
+      "beach": "1QCAKxOlYNU",
+      "meadow": "iGR37-pi0H8",
+      "waterfall": "tSYZmuV1HIM",
+      "kaleidoscope": "UK3w8i-7OaQ"
+    }
+  },
+  {
+    "id": "day-37",
+    "day": 37,
+    "title": "Empathy",
+    "chapter": 12,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "13:58",
+    "intent": "trust",
+    "yt": {
+      "beach": "iq-cv5lZpmY",
+      "meadow": "NXqGT8sjosY",
+      "waterfall": "J2YvtzToyb4",
+      "kaleidoscope": "M29UJBeLFKc"
+    }
+  },
+  {
+    "id": "day-38",
+    "day": 38,
+    "title": "Apology is courage",
+    "chapter": 13,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "12:23",
+    "intent": "value-connection",
+    "yt": {
+      "beach": "I-vaJG3nKTE",
+      "meadow": "BmxYR8x4rvM",
+      "waterfall": "EJ4rAtuC39s",
+      "kaleidoscope": "VXXKsEfxV-E"
+    }
+  },
+  {
+    "id": "day-39",
+    "day": 39,
+    "title": "The tools to apologizing",
+    "chapter": 13,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "14:21",
+    "intent": "apology-trust",
+    "yt": {
+      "beach": "Pahl_6WbZyM",
+      "meadow": "fdAgTmEavAQ",
+      "waterfall": "AjUQD5dmCuE",
+      "kaleidoscope": "4SQDUCDBuQk"
+    }
+  },
+  {
+    "id": "day-40",
+    "day": 40,
+    "title": "Apology is healing",
+    "chapter": 13,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "10:30",
+    "intent": "gift-apology",
+    "yt": {
+      "beach": "FJ6V5eHEu9o",
+      "meadow": "XH0-TyeF8hg",
+      "waterfall": "Kxs_fUTp4QE",
+      "kaleidoscope": "tSfwyjhZlIg"
+    }
+  },
+  {
+    "id": "day-41",
+    "day": 41,
+    "title": "Perfection is an illusion",
+    "chapter": 14,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "13:37",
+    "intent": "be-human",
+    "yt": {
+      "beach": "eWTiFoUXub4",
+      "meadow": "XZukRZqrQS0",
+      "waterfall": "aTZ5L_3Mqyw",
+      "kaleidoscope": "-4bMrRkJyuo"
+    }
+  },
+  {
+    "id": "day-42",
+    "day": 42,
+    "title": "Imperfection is creativity",
+    "chapter": 14,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "15:05",
+    "intent": "imperfection-enough",
+    "yt": {
+      "beach": "v0boBpzZeAw",
+      "meadow": "JbEszarydcE",
+      "waterfall": "gBVE58ef26E",
+      "kaleidoscope": "Ms_L7Teg3co"
+    }
+  },
+  {
+    "id": "day-43",
+    "day": 43,
+    "title": "Progress not perfection",
+    "chapter": 14,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "15:53",
+    "intent": "courage-begin",
+    "yt": {
+      "beach": "olTwuEDUZ6k",
+      "meadow": "n9yFRrv-IAA",
+      "waterfall": "zbsPNeY9wgs",
+      "kaleidoscope": "jqGTdVak09c"
+    }
+  },
+  {
+    "id": "day-44",
+    "day": 44,
+    "title": "Vulnerability is strength",
+    "chapter": 15,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "12:36",
+    "intent": "show-vulnerability",
+    "yt": {
+      "beach": "l4ZjIWZk-OM",
+      "meadow": "GWmg5MBrbeI",
+      "waterfall": "t6jC6YNaxFw",
+      "kaleidoscope": "h3dZk6ICtmU"
+    }
+  },
+  {
+    "id": "day-45",
+    "day": 45,
+    "title": "Deeper relationships",
+    "chapter": 15,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "10:06",
+    "intent": "deeper-bonds",
+    "yt": {
+      "beach": "wmqlD2lLqws",
+      "meadow": "RPSvX7rPo9s",
+      "waterfall": "gkOdDwDT-w8",
+      "kaleidoscope": "BQ4iHavVVCM"
+    }
+  },
+  {
+    "id": "day-46",
+    "day": 46,
+    "title": "Power thorugh vulnerability",
+    "chapter": 15,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "12:12",
+    "intent": "expand-life",
+    "yt": {
+      "beach": "Rc1lvMUh5Xo",
+      "meadow": "vrEsNj0rMaY",
+      "waterfall": "BXM1hU9y1II",
+      "kaleidoscope": "uQ-I5y4UmTI"
+    }
+  },
+  {
+    "id": "day-47",
+    "day": 47,
+    "title": "The power of mirroring",
+    "chapter": 16,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "14:22",
+    "intent": "mirror-reflect",
+    "yt": {
+      "beach": "huqph2-faNo",
+      "meadow": "BA8zvAoCgyI",
+      "waterfall": "R-7U1urB90w",
+      "kaleidoscope": "ztfTsIBiCq4"
+    }
+  },
+  {
+    "id": "day-48",
+    "day": 48,
+    "title": "Using the mirror",
+    "chapter": 16,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "14:31",
+    "intent": "good-mirror",
+    "yt": {
+      "beach": "6KAYk4UlWBw",
+      "meadow": "YNfHumVynnM",
+      "waterfall": "zDiqN2H60bg",
+      "kaleidoscope": "x3a7Uf6-gEw"
+    }
+  },
+  {
+    "id": "day-49",
+    "day": 49,
+    "title": "Authenticity",
+    "chapter": 16,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "16:11",
+    "intent": "authenticity",
+    "yt": {
+      "beach": null,
+      "meadow": null,
+      "waterfall": null,
+      "kaleidoscope": null
+    }
+  },
+  {
+    "id": "day-50",
+    "day": 50,
+    "title": "The power of vision boards",
+    "chapter": 17,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "13:01",
+    "intent": "train-mind",
+    "yt": {
+      "beach": "I-Xb7sXLPsM",
+      "meadow": "AmEjpyMpJw4",
+      "waterfall": "bPYSUV8y3KA",
+      "kaleidoscope": "zzrVvX1fZZU"
+    }
+  },
+  {
+    "id": "day-51",
+    "day": 51,
+    "title": "Emotion as your guide",
+    "chapter": 17,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "15:16",
+    "intent": "project-emotion",
+    "yt": {
+      "beach": "YLlZ7Aathoc",
+      "meadow": "BUMl-4YJ1i8",
+      "waterfall": "C3E7NHBNpBQ",
+      "kaleidoscope": "Vcnb_ROisFI"
+    }
+  },
+  {
+    "id": "day-52",
+    "day": 52,
+    "title": "Embodying your vision",
+    "chapter": 17,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "14:21",
+    "intent": "vision-present",
+    "yt": {
+      "beach": "Xko4zSk1vso",
+      "meadow": "m-zJ59yvTAk",
+      "waterfall": "RgvPZJygWCw",
+      "kaleidoscope": "xwTXf2NX4wU"
+    }
+  },
+  {
+    "id": "day-53",
+    "day": 53,
+    "title": "Being alone is not lonely",
+    "chapter": 18,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "13:11",
+    "intent": "friendship-find",
+    "yt": {
+      "beach": "3bKtesC0ixY",
+      "meadow": "DDE08rEtdzk",
+      "waterfall": "trzukozvB9w",
+      "kaleidoscope": "7lsbaARNRQU"
+    }
+  },
+  {
+    "id": "day-54",
+    "day": 54,
+    "title": "Be Self-ish",
+    "chapter": 18,
+    "level": "Beginner",
+    "type": "Gentle Stretch",
+    "duration": "18:04",
+    "intent": "self-ish",
+    "yt": {
+      "beach": "LRVhSzvn3zI",
+      "meadow": "ugqnSZwEXME",
+      "waterfall": "euAPBWESAPo",
+      "kaleidoscope": "EMnI2ueBpJU"
+    }
+  },
+  {
+    "id": "day-55",
+    "day": 55,
+    "title": "A good fiend reflects our truth",
+    "chapter": 18,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "22:07",
+    "intent": "friendship-walk",
+    "yt": {
+      "beach": "aCFtpJpDV5A",
+      "meadow": "d9YuPyGKJ1o",
+      "waterfall": "sMqjN2CPdEE",
+      "kaleidoscope": "rcUFBfJIL8A"
+    }
+  },
+  {
+    "id": "day-56",
+    "day": 56,
+    "title": "Yes,...and creates acceptance",
+    "chapter": 19,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": null,
+    "intent": "obstacles-possibilities",
+    "yt": {
+      "beach": null,
+      "meadow": null,
+      "waterfall": null,
+      "kaleidoscope": null
+    }
+  },
+  {
+    "id": "day-57",
+    "day": 57,
+    "title": "Accept and grow",
+    "chapter": 19,
+    "level": "Beginner",
+    "type": "Arm Day",
+    "duration": "14:21",
+    "intent": "build-solutions",
+    "yt": {
+      "beach": "II6jCc6r_98",
+      "meadow": "HMY2Tp7OGl8",
+      "waterfall": "nHm4SqzgjSg",
+      "kaleidoscope": "7z6gZfhv2Bw"
+    }
+  },
+  {
+    "id": "day-58",
+    "day": 58,
+    "title": "Play in what life gives",
+    "chapter": 19,
+    "level": "Beginner",
+    "type": "Leg Day",
+    "duration": "15:31",
+    "intent": "add-to-reality",
+    "yt": {
+      "beach": "kT1TYhYa4Bk",
+      "meadow": "lvV9D5ePlWo",
+      "waterfall": "2jIR_cXdKLo",
+      "kaleidoscope": "2f2vQtf3eOo"
+    }
+  },
+  {
+    "id": "day-59",
+    "day": 59,
+    "title": "The mind as one part",
+    "chapter": 20,
+    "level": "Beginner",
+    "type": "Whole Body",
+    "duration": "13:04",
+    "intent": "observer-mind",
+    "yt": {
+      "beach": "ic0cxC-PoCw",
+      "meadow": "gtr_0Mb2rWY",
+      "waterfall": "odC1Dw7TsZM",
+      "kaleidoscope": "5avHjnmblcA"
+    }
+  },
+  {
+    "id": "day-60",
+    "day": 60,
+    "title": "The body as a temple",
+    "chapter": 20,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "12:05",
+    "intent": "nourish-temple",
+    "yt": {
+      "beach": "MPQ00Vpm7Ig",
+      "meadow": "T0XLo2dwRaE",
+      "waterfall": "Ar1050-RVwk",
+      "kaleidoscope": "_k3nH5BOYFQ"
+    }
+  },
+  {
+    "id": "day-61",
+    "day": 61,
+    "title": "Honor the spirit",
+    "chapter": 20,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "17:00",
+    "intent": "meaning",
+    "yt": {
+      "beach": "xJuN8hp8s6o",
+      "meadow": "Mp_sERS3JnM",
+      "waterfall": "fd3jcFJyWhs",
+      "kaleidoscope": "OYiL2xK_Kf4"
+    }
+  },
+  {
+    "id": "day-62",
+    "day": 62,
+    "title": "Become ready",
+    "chapter": 21,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "12:35",
+    "intent": "enjoy-mundane",
+    "yt": {
+      "beach": "o5U742WJfT8",
+      "meadow": "C-GliWjzvs8",
+      "waterfall": "bY_mjCNMogI",
+      "kaleidoscope": "dK9PJRT6bY8"
+    }
+  },
+  {
+    "id": "day-63",
+    "day": 63,
+    "title": "Flow into life",
+    "chapter": 21,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "16:16",
+    "intent": "presence-work",
+    "yt": {
+      "beach": "SzsYL2ocjY0",
+      "meadow": "BKD1539Go8I",
+      "waterfall": "Pl9J3R8-uUg",
+      "kaleidoscope": "PG1vaNdq_2U"
+    }
+  },
+  {
+    "id": "day-64",
+    "day": 64,
+    "title": "Focussed presence",
+    "chapter": 21,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": "15:59",
+    "intent": "quiet-excellence",
+    "yt": {
+      "beach": "fh-eFhnlqTs",
+      "meadow": "8cLsYtpHVTQ",
+      "waterfall": "R-uBz4nguQo",
+      "kaleidoscope": "3boGK-04_JY"
+    }
+  },
+  {
+    "id": "day-65",
+    "day": 65,
+    "title": "The doorway to newness",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Gentle Stretch",
+    "duration": "14:18",
+    "intent": "newness-growth",
+    "yt": {
+      "beach": "N-e34dh4ldU",
+      "meadow": "XvyzDaulKj4",
+      "waterfall": "zGSBwZpETHM",
+      "kaleidoscope": "DlYKqTYgCOg"
+    }
+  },
+  {
+    "id": "day-66",
+    "day": 66,
+    "title": "Growth mindset",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "12:13",
+    "intent": "feedback",
+    "yt": {
+      "beach": "n5jgdDLDSdg",
+      "meadow": "EgclJH2tBds",
+      "waterfall": "JtSp1pmJnyg",
+      "kaleidoscope": "XPrxkoahkGw"
+    }
+  },
+  {
+    "id": "day-67",
+    "day": 67,
+    "title": "Evolution is best shared",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "19:25",
+    "intent": "guidance",
+    "yt": {
+      "beach": "ip1v-IcYOQk",
+      "meadow": "Zu40zMDwMxc",
+      "waterfall": "j1H_AWZl_8Q",
+      "kaleidoscope": "_0TrpYlS19A"
+    }
+  },
+  {
+    "id": "day-68",
+    "day": 68,
+    "title": "Allow the common cold",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "14:40",
+    "intent": "body-clean",
+    "yt": {
+      "beach": "jPnY1cuMl-A",
+      "meadow": "qdBKOtGUp6s",
+      "waterfall": "H029t83LNBo",
+      "kaleidoscope": "6ljgvb-KBWw"
+    }
+  },
+  {
+    "id": "day-69",
+    "day": 69,
+    "title": "Enjoy solitude",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "16:53",
+    "intent": "solitude",
+    "yt": {
+      "beach": "uCTUHJSed0E",
+      "meadow": "XnjrZHSYypA",
+      "waterfall": "ZXBdzoRLO5s",
+      "kaleidoscope": "oW-l7lOtlKk"
+    }
+  },
+  {
+    "id": "day-70",
+    "day": 70,
+    "title": "Life can tease",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": "14:46",
+    "intent": "step-away",
+    "yt": {
+      "beach": "tHhFNsRf0CE",
+      "meadow": "2x4vBxiW2gY",
+      "waterfall": "aPLMZ-ldF14",
+      "kaleidoscope": "3voUZY0kNmk"
+    }
+  },
+  {
+    "id": "day-71",
+    "day": 71,
+    "title": "Abundance",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Gentle Stretch",
+    "duration": "19:52",
+    "intent": "abundance",
+    "yt": {
+      "beach": "-t84HUggT0g",
+      "meadow": "MNwuA-s25LE",
+      "waterfall": "Ke8hrXlL-ts",
+      "kaleidoscope": "crwNFSC3g24"
+    }
+  },
+  {
+    "id": "day-72",
+    "day": 72,
+    "title": "Feel more of life",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "25:18",
+    "intent": "sensitivity",
+    "yt": {
+      "beach": "7FUUbVDlyh8",
+      "meadow": "u-1eU2G3KkU",
+      "waterfall": "0gJVTXjn0Co",
+      "kaleidoscope": "TjnJ9y3Z1sc"
+    }
+  },
+  {
+    "id": "day-73",
+    "day": 73,
+    "title": "Welcome all visitors",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "22:38",
+    "intent": "welcome-visitors",
+    "yt": {
+      "beach": "rKIAWv95tDw",
+      "meadow": "fJUNmJyxTAA",
+      "waterfall": "q90Wl1d1TSo",
+      "kaleidoscope": "520sB7FkGlU"
+    }
+  },
+  {
+    "id": "day-74",
+    "day": 74,
+    "title": "Finding lifes value",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "23:07",
+    "intent": "value-evolution",
+    "yt": {
+      "beach": "wRa8mai6OvM",
+      "meadow": "LbVwUB5aESk",
+      "waterfall": "SRTYxE2_7qI",
+      "kaleidoscope": "QxyOU_bCHS0"
+    }
+  },
+  {
+    "id": "day-75",
+    "day": 75,
+    "title": "Projecting life",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "14:40",
+    "intent": "choose-actions",
+    "yt": {
+      "beach": "xT3KeXfUf98",
+      "meadow": "GqPhkXYgXQ0",
+      "waterfall": "E0zALzWRjqU",
+      "kaleidoscope": "O1ginWsSvNg"
+    }
+  },
+  {
+    "id": "day-76",
+    "day": 76,
+    "title": "Celebrating lifes metrics",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": "18:21",
+    "intent": "life-by-design",
+    "yt": {
+      "beach": "OoGDy5vWnfU",
+      "meadow": "qJMztKTsjLM",
+      "waterfall": "wG3BeZT37Eg",
+      "kaleidoscope": "N3bopVviKk8"
+    }
+  },
+  {
+    "id": "day-77",
+    "day": 77,
+    "title": "The grief process",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Gentle Stretch",
+    "duration": "20:48",
+    "intent": "grieve",
+    "yt": {
+      "beach": "FDmb7lr7PL0",
+      "meadow": "hXAlvq2r7es",
+      "waterfall": "31ctSoYEEMc",
+      "kaleidoscope": "0m3wwvqQvAg"
+    }
+  },
+  {
+    "id": "day-78",
+    "day": 78,
+    "title": "Synchronicity",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "16:47",
+    "intent": "synchronicity",
+    "yt": {
+      "beach": "L7OSg4DGttU",
+      "meadow": "NRmcJ5yQ9Yw",
+      "waterfall": "1RUtCTI2INk",
+      "kaleidoscope": "mAymn8-EX9A"
+    }
+  },
+  {
+    "id": "day-79",
+    "day": 79,
+    "title": "Feel everything",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "16:26",
+    "intent": "feel-everything",
+    "yt": {
+      "beach": "p4GsNDa5aaU",
+      "meadow": "ujYxDKJNejg",
+      "waterfall": "oqtgdcHHBG4",
+      "kaleidoscope": "dzgCpONoDvo"
+    }
+  },
+  {
+    "id": "day-80",
+    "day": 80,
+    "title": "Letting emotions flourish",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "20:24",
+    "intent": "let-emotions-pass",
+    "yt": {
+      "beach": "4BzFEJz81J0",
+      "meadow": "mIF38_C4ivA",
+      "waterfall": "AmGPVtgo6aY",
+      "kaleidoscope": "X_dW5NEY8QA"
+    }
+  },
+  {
+    "id": "day-81",
+    "day": 81,
+    "title": "Arrival",
+    "chapter": 22,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "16:10",
+    "intent": "arrival",
+    "yt": {
+      "beach": "wHxtDL2XU6c",
+      "meadow": "QKUGqXuObtI",
+      "waterfall": "FCIEfELnk-0",
+      "kaleidoscope": "8u2KdBja7Xk"
+    }
+  },
+  {
+    "id": "day-82",
+    "day": 82,
+    "title": "Yoga",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": "15:11",
+    "intent": "i-am-yoga",
+    "yt": {
+      "beach": "ceHcVYtEk_4",
+      "meadow": "mTQlo80G0UQ",
+      "waterfall": "MHl6zqodprU",
+      "kaleidoscope": "q_-j7FjI-sY"
+    }
+  },
+  {
+    "id": "day-83",
+    "day": 83,
+    "title": "Body wisdom",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Gentle Stretch",
+    "duration": "15:38",
+    "intent": "pathway-alignment",
+    "yt": {
+      "beach": "sULiaMNi8hQ",
+      "meadow": "NgQxYx0qGWQ",
+      "waterfall": "qA2YSVyKaSQ",
+      "kaleidoscope": "nd2b00xkA6o"
+    }
+  },
+  {
+    "id": "day-84",
+    "day": 84,
+    "title": "Yoga mat wisdom",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "13:02",
+    "intent": "mat-teaches",
+    "yt": {
+      "beach": "_021_GFGiH4",
+      "meadow": "PmidYsfLeX0",
+      "waterfall": "FbDJHcbO95o",
+      "kaleidoscope": "YT73eAy1txE"
+    }
+  },
+  {
+    "id": "day-85",
+    "day": 85,
+    "title": "The mirror mat",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "17:25",
+    "intent": "yoga-shows",
+    "yt": {
+      "beach": "clQuSrZIP-Q",
+      "meadow": "KHumUFlehyc",
+      "waterfall": "ChcrQZY0FVI",
+      "kaleidoscope": "Ck_66T5-6rM"
+    }
+  },
+  {
+    "id": "day-86",
+    "day": 86,
+    "title": "Yoga reaches me outward",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Arm Day",
+    "duration": "17:02",
+    "intent": "everyday-yogi",
+    "yt": {
+      "beach": "f9YttlUG8eA",
+      "meadow": "iafq3awxf4Q",
+      "waterfall": "zhy-NNvvou4",
+      "kaleidoscope": "D92ly2Z_zBE"
+    }
+  },
+  {
+    "id": "day-87",
+    "day": 87,
+    "title": "Pracice becomes identity",
+    "chapter": 23,
+    "level": "Moderate",
+    "type": "Leg Day",
+    "duration": "17:54",
+    "intent": "yogi-searched",
+    "yt": {
+      "beach": "zb_xJuPbKp4",
+      "meadow": "Kgm9w7Iqwzk",
+      "waterfall": "mkaxSaj3lsQ",
+      "kaleidoscope": "0QyJTlu3HEA"
+    }
+  },
+  {
+    "id": "day-88",
+    "day": 88,
+    "title": "Integrate everything into the everyday",
+    "chapter": 24,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": "15:42",
+    "intent": "life-practice",
+    "yt": {
+      "beach": "HI2KyUVxtc4",
+      "meadow": "JljX-PwZtEU",
+      "waterfall": "DW_JTlZQnns",
+      "kaleidoscope": "V5Gc19OtVik"
+    }
+  },
+  {
+    "id": "day-89",
+    "day": 89,
+    "title": "Weave mind body spirit into presence",
+    "chapter": 24,
+    "level": "Moderate",
+    "type": "Gentle Stretch",
+    "duration": "18:29",
+    "intent": "integration",
+    "yt": {
+      "beach": "xGp9MEdjK9c",
+      "meadow": "sdvRjBkD82E",
+      "waterfall": "nqpv0QY4pHg",
+      "kaleidoscope": "T4jYBCEFwck"
+    }
+  },
+  {
+    "id": "day-90",
+    "day": 90,
+    "title": "Completion & New Beginning",
+    "chapter": 24,
+    "level": "Moderate",
+    "type": "Whole Body",
+    "duration": null,
+    "intent": "integration",
+    "yt": {
+      "beach": null,
+      "meadow": null,
+      "waterfall": null,
+      "kaleidoscope": null
+    }
+  }
+]

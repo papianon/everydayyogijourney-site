@@ -1,0 +1,34 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Rich from "../components/Rich.astro";
+import Cta from "../components/Cta.astro";
+import Band from "../components/Band.astro";
+import PageHero from "../components/PageHero.astro";
+import { getSiteData, pageData } from "../lib/site";
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("challenge", "challenge");
+---
+<Layout title={p.seo.title} description={p.seo.description}>
+  <PageHero hero={p.hero} links={L}>
+    <div class="btns" style="margin-top:30px">{p.hero.ctas.map((c: any, i: number) => <Cta cta={c} links={L} class={i ? "btn btn-ghost" : "btn btn-main"} />)}</div>
+  </PageHero>
+
+  <section><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">{p.experience.eyebrow}</span><h2><Rich text={p.experience.heading} links={L} /></h2>
+      <ul class="check">{p.experience.checks.map((c: string) => <li><Rich text={c} links={L} /></li>)}</ul></div>
+    <div class="grid2" style="gap:16px">
+      {p.experience.settings.map((s: any) => (
+        <div class="card reveal" style="text-align:center"><div style="font-size:34px" aria-hidden="true">{s.icon}</div><h3 style="font-size:24px">{s.name}</h3><p class="small">{s.text}</p></div>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="mist"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">{p.book.eyebrow}</span><h2>{p.book.heading}</h2><p class="lead" style="margin:0 auto">{p.book.lede}</p></div>
+    <div class="grid3 steps">{p.book.steps.map((s: any) => <div class="card step reveal"><h3>{s.heading}</h3><p><Rich text={s.text} links={L} /></p></div>)}</div>
+    <div style="text-align:center;margin-top:36px"><Cta cta={p.book.cta} links={L} class="btn btn-line" /></div>
+  </div></section>
+
+  <Band band={p.band} links={L} />
+</Layout>

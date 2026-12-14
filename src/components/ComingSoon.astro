@@ -1,0 +1,16 @@
+---
+// The 3 "coming soon" pages (full-workouts, retreat, store): content in src/content/pages/<id>.json.
+import Layout from "../layouts/Layout.astro";
+import PageHero from "./PageHero.astro";
+import Cta from "./Cta.astro";
+import { getSiteData, pageData } from "../lib/site";
+interface Props { id: "full-workouts" | "retreat" | "store" }
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("soon", Astro.props.id);
+---
+<Layout title={p.seo.title} description={p.seo.description}>
+  <PageHero hero={p.hero} links={L} tall>
+    <div class="btns" style="margin-top:28px">{p.hero.ctas.map((c: any, i: number) => <Cta cta={c} links={L} class={i ? "btn btn-ghost" : "btn btn-main"} />)}</div>
+  </PageHero>
+</Layout>

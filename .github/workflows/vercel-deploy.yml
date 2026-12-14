@@ -1,0 +1,54 @@
+# Deploys every push to Derek's Vercel project everydayyogijourney-site (team ALBD).
+# main -> Production; any other branch (e.g. web/<job> from the website workflow) -> Preview.
+# The job's `environment` makes GitHub record a deployment + deployment_status (success/failure, with the URL),
+# which the GitHub webhook sends to the board's WEB DEPLOY WATCH.
+# Secrets VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID live in the Production and Preview ENVIRONMENTS;
+# Production only accepts branch main. Actions and the Vercel CLI are pinned (update deliberately).
+name: Vercel deploy
+on:
+  push:
+    branches: ["**"]
+concurrency:
+  group: vercel-${{ github.ref }}
+  # Previews: a newer push replaces an older build. main: queue, never cancel, so every merge's production
+  # deploy finishes and WEB DEPLOY WATCH sees its merge_sha.
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: ${{ github.ref == 'refs/heads/main' && 'Production' || 'Preview' }}
+      url: ${{ steps.deploy.outputs.url }}
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      TARGET: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+      - run: npm install --global vercel@68.6.0
+      - run: vercel pull --yes --environment=$TARGET --token=${{ secrets.VERCEL_TOKEN }}
+      - name: Build
+        id: build
+        run: |
+          set -o pipefail
+          vercel build $([ "$TARGET" = production ] && echo --prod) --token=${{ secrets.VERCEL_TOKEN }} 2>&1 | tee build.log
+      - id: deploy
+        run: |
+          url=$(vercel deploy --prebuilt $([ "$TARGET" = production ] && echo --prod) --token=${{ secrets.VERCEL_TOKEN }})
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+      # Failure notes for the board's WEB DEPLOY WATCH (read as check-run annotations):
+      # "Build failed" = the site's code didn't build (the agent may fix it);
+      # "Deploy setup failed" = anything else (install, vercel pull/deploy, token, outage); NOT a code problem.
+      - name: Report build errors
+        if: failure() && steps.build.outcome == 'failure'
+        run: |
+          msg=$(grep -iE 'error|failed' build.log 2>/dev/null | tail -n 20 | sed ':a;N;$!ba;s/\n/%0A/g' | cut -c1-3000)
+          echo "::error title=Build failed::${msg:-the build failed (no error lines captured)}"
+      - name: Report deploy setup failure
+        if: failure() && steps.build.outcome != 'failure'
+        run: echo "::error title=Deploy setup failed::a deploy step other than the site build failed (install, vercel pull or vercel deploy); this is not a problem in the site's code"

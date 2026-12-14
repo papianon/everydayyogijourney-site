@@ -1,0 +1,9 @@
+---
+// The teal call-to-action band near the bottom of a page.
+import Cta from "./Cta.astro";
+interface Props { band: { heading: string; text: string; cta: { label: string; href: string; gate?: boolean } }; links: Record<string, string> }
+const { band, links } = Astro.props;
+---
+<section><div class="wrap"><div class="cta-band reveal">
+  <h2>{band.heading}</h2><p>{band.text}</p><Cta cta={band.cta} links={links} class="btn" />
+</div></div></section>

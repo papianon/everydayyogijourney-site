@@ -1,0 +1,7 @@
+---
+// A content link/button: {label, href, gate?}. gate = the medical disclaimer comes first (links into the video library).
+import { linkAttrs } from "../lib/inline";
+interface Props { cta: { label: string; href: string; gate?: boolean }; links: Record<string, string>; class?: string }
+const { cta, links, class: cls = "btn btn-main" } = Astro.props;
+---
+<a class={cls} {...linkAttrs(cta.href, links)} data-gate={cta.gate ? "1" : undefined}>{cta.label}</a>

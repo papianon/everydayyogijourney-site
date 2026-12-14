@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "The 90-Day Yoga Challenge | Everyday Yogi Journey",
+    "description": "24 chapters. 90 daily yoga practices, each with a guided meditation and 4 settings. Aligned with Derek McNulty's book A Life by Design. Free."
+  },
+  "hero": {
+    "eyebrow": "The 90-Day Challenge",
+    "heading": "90 days to a practice\nthat stays with you",
+    "lede": "24 chapters. 90 daily practices. Each one aligned with a chapter of *A Life by Design*, focused on intention, movement and growth.",
+    "ctas": [
+      { "label": "Start the challenge →", "href": "/challenge-videos", "gate": true },
+      { "label": "See all 90 videos", "href": "/challenge-videos" }
+    ]
+  },
+  "experience": {
+    "eyebrow": "What you'll experience",
+    "heading": "Everything you need, {nothing you don't}",
+    "checks": [
+      "90 guided yoga practices, each in 4 immersive settings",
+      "A daily intention from one of 24 chapters of Derek's book",
+      "A guided meditation to close every session",
+      "A gentle build from beginner to moderate",
+      "Track your progress as you go"
+    ],
+    "settings": [
+      { "env": "beach", "icon": "🌊", "name": "Beach", "text": "Waves and open sky" },
+      { "env": "meadow", "icon": "🌿", "name": "Meadow", "text": "Grass and birdsong" },
+      { "env": "waterfall", "icon": "💧", "name": "Waterfall", "text": "Falling water" },
+      { "env": "kaleidoscope", "icon": "✨", "name": "Kaleidoscope", "text": "Slow, shifting colour" }
+    ]
+  },
+  "book": {
+    "eyebrow": "The complete experience",
+    "heading": "The book + the challenge",
+    "lede": "A living, breathing companion to Derek's guide to conscious, intentional living.",
+    "steps": [
+      { "heading": "The book", "text": "Mind, body and spirit alignment, drawn from 16,000 conversations across America." },
+      { "heading": "The challenge", "text": "Puts those ideas into daily practice with 90 workouts for your living trilogy." },
+      { "heading": "Together", "text": "A complete path to living by design, with clarity, intention and purpose." }
+    ],
+    "cta": { "label": "Get the book on Amazon ↗", "href": "link:amazon" }
+  },
+  "band": {
+    "heading": "Ready to begin?",
+    "text": "90 videos · 4 settings · filter by chapter, type and level.",
+    "cta": { "label": "Open the video library →", "href": "/challenge-videos", "gate": true }
+  }
+}

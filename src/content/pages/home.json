@@ -1,0 +1,135 @@
+{
+  "seo": {
+    "title": "Everyday Yogi Journey | Free 90-Day Yoga Challenge",
+    "description": "Guided yoga for every level, with a meditation at the end of every session. A free 90-day challenge with Derek McNulty, one intentional day at a time."
+  },
+  "hero": {
+    "eyebrow": "Free 90-day yoga challenge",
+    "heading": "Begin your\n{everyday yogi} journey",
+    "lede": "Guided yoga for every level, with a meditation at the end of every session. One intentional day at a time.",
+    "ctas": [
+      {
+        "label": "Start the 90-Day Challenge →",
+        "href": "/90-day-challenge"
+      },
+      {
+        "label": "Browse the videos",
+        "href": "/challenge-videos"
+      }
+    ],
+    "stats": [
+      {
+        "value": "90",
+        "label": "daily practices"
+      },
+      {
+        "value": "4",
+        "label": "calming backdrops"
+      },
+      {
+        "value": "24",
+        "label": "chapters of intention"
+      },
+      {
+        "value": "Free",
+        "label": "for everyone"
+      }
+    ],
+    "image": {
+      "key": "hero",
+      "alt": ""
+    }
+  },
+  "welcome": {
+    "eyebrow": "Welcome",
+    "heading": "More than a workout. {A way of living.}",
+    "lede": "Each day pairs a yoga practice with an intention from Derek's book, *A Life by Design*, then closes with a guided meditation to settle your mind.",
+    "checks": [
+      "Beginner to moderate. Modifications in every session.",
+      "Practise on the beach, in a meadow, by a waterfall or in a kaleidoscope.",
+      "All you need is a mat and comfortable clothes."
+    ],
+    "cta": {
+      "label": "How the challenge works",
+      "href": "/90-day-challenge"
+    },
+    "video": {
+      "id": "ebR_5x5RMFg",
+      "title": "Everyday Yogi Journey: 90 Day Challenge intro",
+      "poster": "intro"
+    }
+  },
+  "paths": {
+    "eyebrow": "Explore your path",
+    "heading": "Three ways to practise",
+    "items": [
+      {
+        "heading": "90-Day Challenge",
+        "text": "90 workouts and 90 guided meditations, each with 4 settings to match your mood.",
+        "go": "Start the challenge →",
+        "href": "/90-day-challenge",
+        "image": {
+          "key": "path_challenge",
+          "alt": ""
+        }
+      },
+      {
+        "heading": "Full Workouts",
+        "text": "Longer sessions for a deeper practice, with guest instructors.",
+        "go": "Coming soon →",
+        "href": "/full-workouts",
+        "image": {
+          "key": "path_workouts",
+          "alt": ""
+        }
+      },
+      {
+        "heading": "Yogi Lifestyle",
+        "text": "Breathwork, sound therapy, meditation and the philosophy behind it all.",
+        "go": "Discover more →",
+        "href": "/yogi-lifestyle",
+        "image": {
+          "key": "path_lifestyle",
+          "alt": ""
+        }
+      }
+    ]
+  },
+  "guide": {
+    "eyebrow": "Meet your guide",
+    "heading": "Derek McNulty",
+    "subtitle": "Author, yogi and guide to intentional living",
+    "paragraphs": [
+      "Born in Ireland, shaped by Europe and transformed in America, Derek has been an electrical technician, a pilot, a scuba instructor and a restaurateur. He reached the American dream and found something was still missing.",
+      "So he sold everything and spent three years driving across America, holding more than 16,000 conversations. From them came one realisation: we are a living trilogy of mind, body and spirit. When the three align, a fulfilled life follows.",
+      "That became *A Life by Design*, and this free 90-day challenge is its companion."
+    ],
+    "stats": [
+      {
+        "value": "16,000+",
+        "label": "conversations across America"
+      },
+      {
+        "value": "3",
+        "label": "continents: Ireland, Europe, America"
+      },
+      {
+        "value": "1",
+        "label": "mission: help you live by design"
+      }
+    ],
+    "image": {
+      "key": "derek",
+      "alt": "Derek McNulty"
+    }
+  },
+  "quote": "“A life by design is not a life without challenges. It is a life that meets every challenge with intention, breath and an unshakeable center.”",
+  "band": {
+    "heading": "Your first practice is waiting",
+    "text": "Day 1 takes about 14 minutes. Roll out your mat and begin.",
+    "cta": {
+      "label": "Start Day 1 →",
+      "href": "/challenge-videos"
+    }
+  }
+}

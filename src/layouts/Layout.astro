@@ -1,0 +1,122 @@
+---
+// Base layout: head (SEO: title, description, canonical, Open Graph, Twitter, JSON-LD), header/nav, footer, the
+// medical-disclaimer pop-up (gate) and the site script (menu, header, reveal, gate). Page-specific bits come in as props.
+import "@fontsource/inter/latin-300.css";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-500.css";
+import "@fontsource/inter/latin-600.css";
+import "@fontsource/cormorant-garamond/latin-400.css";
+import "@fontsource/cormorant-garamond/latin-500.css";
+import "@fontsource/cormorant-garamond/latin-600.css";
+import "@fontsource/cormorant-garamond/latin-400-italic.css";
+import "@fontsource/cormorant-garamond/latin-500-italic.css";
+import "../styles/global.css";
+import { getImage, Image } from "astro:assets";
+import { images, type ImageKey } from "../lib/images";
+import { getSiteData, linkAttrs } from "../lib/site";
+import Rich from "../components/Rich.astro";
+
+interface Props {
+  title: string;          // full <title>
+  description: string;    // meta description
+  ogImage?: ImageKey;     // photo used for the 1200x630 social card
+  jsonld?: object[];      // structured data blocks for this page
+  noindex?: boolean;      // e.g. the 404 page
+}
+const { title, description, ogImage = "hero", jsonld = [], noindex = false } = Astro.props;
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+
+// build.format "file" makes the build-time pathname "/contact.html"; the served URL is "/contact" (cleanUrls).
+const path = Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "").replace(/\/$/, "") || "/";
+const canonical = new URL(path, Astro.site).href.replace(/\/$/, path === "/" ? "/" : "");
+const og = await getImage({ src: images[ogImage], width: 1200, height: 630, fit: "cover", format: "jpg" });
+const ogUrl = new URL(og.src, Astro.site).href;
+const icon = await getImage({ src: images.logo, width: 180, height: 180, format: "png" });
+const isActive = (href: string) => (href === "/" ? path === "/" : path === href);
+const year = new Date().getFullYear();
+const ld = [
+  { "@context": "https://schema.org", "@type": "Organization", name: site.name, url: new URL("/", Astro.site).href,
+    logo: new URL(icon.src, Astro.site).href, sameAs: site.socials.map((s) => L[s.link]) },
+  ...jsonld,
+];
+// JSON inside <script>: escape "<" so a value can never close the tag.
+const ldJson = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  {!noindex && <link rel="canonical" href={canonical} />}
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta name="theme-color" content="#101c38" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href={icon.src} />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={site.name} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogUrl} />
+  <script type="application/ld+json" set:html={ldJson(ld.length === 1 ? ld[0] : ld)} />
+  <script is:inline>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">{site.skip}</a>
+  <header class="nav over" id="nav"><div class="wrap">
+    <a class="logo" href="/"><Image src={images.logo} alt="" width={88} height={88} loading="eager" /><span>{site.name}</span></a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <button class="close" type="button" aria-label={site.menuClose}>×</button>
+      {site.nav.map((n) => (
+        <a href={n.href} class:list={{ on: isActive(n.href) }} aria-current={isActive(n.href) ? "page" : undefined}>{n.label}</a>
+      ))}
+      <a class:list={["btn btn-main", { on: isActive(site.navCta.href) }]} href={site.navCta.href} aria-current={isActive(site.navCta.href) ? "page" : undefined}>{site.navCta.label}</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label={site.menuOpen} aria-controls="menu" aria-expanded="false">☰</button>
+  </div></header>
+
+  <main id="main" tabindex="-1">
+    <slot />
+  </main>
+
+  <footer><div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="/"><Image src={images.logo} alt="" width={88} height={88} /><span>{site.name}</span></a>
+        <p style="margin-top:16px;max-width:300px">{site.tagline}</p>
+        <div class="social">{site.socials.map((s) => <a {...linkAttrs(`link:${s.link}`, L)} aria-label={s.name}>{s.short}</a>)}</div>
+      </div>
+      {site.footer.columns.map((c) => (
+        <div><h2 class="fh">{c.heading}</h2>{c.links.map((l) => <a {...linkAttrs(l.href, L)}>{l.label}</a>)}</div>
+      ))}
+    </div>
+    <div class="copy"><span>© {year} {site.footer.copyright}</span><span>{site.footer.note}</span></div>
+  </div></footer>
+
+  <!-- medical-disclaimer gate: shown once before the first video (remembered on this device) -->
+  <div class="modal" id="dm" role="dialog" aria-modal="true" aria-labelledby="dm-h"><div class="mbox disc">
+    <h2 id="dm-h" style="font-size:28px">{site.gate.heading}</h2>
+    <p class="small">{site.gate.text}</p>
+    <label for="dok"><input type="checkbox" id="dok" /><span><Rich text={site.gate.agree} links={L} /></span></label>
+    <div class="btns"><button class="btn btn-main" type="button" id="dm-ok">{site.gate.continue}</button><button class="btn btn-line" type="button" id="dm-cancel">{site.gate.cancel}</button></div>
+  </div></div>
+
+  <script>
+    import "../scripts/site";
+  </script>
+</body>
+</html>
+
+<style is:global>
+  footer h2.fh{color:#fff;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px;font-family:var(--sans);font-weight:600;line-height:1.4}
+</style>

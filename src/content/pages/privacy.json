@@ -1,0 +1,143 @@
+{
+  "seo": {
+    "title": "Privacy Policy | Everyday Yogi Journey",
+    "description": "What Everyday Yogi Journey collects (only what you send through the contact form), how YouTube videos and your saved progress work, and your choices."
+  },
+  "hero": {
+    "eyebrow": "Legal",
+    "heading": "Privacy policy",
+    "lede": "What we collect, why, and the choices you have."
+  },
+  "updated": "Last updated: December 14, 2026",
+  "blocks": [
+    {
+      "kind": "p",
+      "text": "This policy explains what information Everyday Yogi Journey collects when you use everydayyogijourney.com, why, and what choices you have. Everyday Yogi Journey is run by Derek McNulty in the State of Florida, USA. In this policy, “we” and “us” means Everyday Yogi Journey."
+    },
+    {
+      "kind": "p",
+      "text": "The short version: you can use the whole site without telling us anything about yourself. We only receive personal information when you choose to send us a message. We don't sell it, we don't use advertising or tracking cookies, and your challenge progress stays on your own device."
+    },
+    {
+      "kind": "h",
+      "text": "Information you send us"
+    },
+    {
+      "kind": "p",
+      "text": "When you use the contact form, we receive:"
+    },
+    {
+      "kind": "ul",
+      "items": [
+        "your name and email address",
+        "your phone number, if you choose to give it",
+        "the topics you tick and your message",
+        "which page you sent it from and when"
+      ]
+    },
+    {
+      "kind": "p",
+      "text": "We use this only to answer you and to follow up about the things you asked about (for example, telling you when Full Workouts or retreats are ready). We won't add you to a newsletter without asking you first. Messages are kept in our private message system so we can reply and keep track of the conversation."
+    },
+    {
+      "kind": "p",
+      "text": "If you email us, your email is handled by our email providers (Microsoft 365 and Gmail) and kept in our mailbox."
+    },
+    {
+      "kind": "h",
+      "text": "Your progress in the challenge"
+    },
+    {
+      "kind": "p",
+      "text": "The video library remembers which days you've marked as done, the setting you last chose and that you've accepted the medical disclaimer. This is saved in your own browser (“local storage”) on your device. It is never sent to us and we can't see it. You can delete it at any time by clearing your browser's site data."
+    },
+    {
+      "kind": "h",
+      "text": "YouTube videos"
+    },
+    {
+      "kind": "p",
+      "text": "Our yoga videos are hosted on YouTube and shown in YouTube's privacy-enhanced mode (youtube-nocookie.com). On the video library, a video loads only when you open it, and the video on the home page loads only when you press play. Once a video loads, YouTube (Google) may collect information such as your IP address and set cookies, under [Google's privacy policy](https://www.youtube.com/t/privacy)."
+    },
+    {
+      "kind": "h",
+      "text": "Cookies and analytics"
+    },
+    {
+      "kind": "p",
+      "text": "We don't use advertising cookies, tracking pixels or analytics tools on this site. Our fonts and images are served from our own site, not from third parties."
+    },
+    {
+      "kind": "h",
+      "text": "Hosting and security"
+    },
+    {
+      "kind": "p",
+      "text": "The site is hosted by Vercel. Like any web host, its servers automatically record technical information (such as your IP address, browser type and the pages requested) to deliver the site and protect it from abuse. Our contact form also uses simple spam checks."
+    },
+    {
+      "kind": "h",
+      "text": "Sharing your information"
+    },
+    {
+      "kind": "p",
+      "text": "We don't sell, rent or trade your personal information. We share it only with the service providers that run the site, our email and our message system for us, or when the law requires it."
+    },
+    {
+      "kind": "h",
+      "text": "Selling products"
+    },
+    {
+      "kind": "p",
+      "text": "We don't sell anything on this site yet. Links to Derek's book go to Amazon, which handles any purchase under its own terms and privacy policy. If we start selling products or retreats here, we'll update this policy before we collect any payment information."
+    },
+    {
+      "kind": "h",
+      "text": "Other websites"
+    },
+    {
+      "kind": "p",
+      "text": "Our site links to Amazon, Instagram, Facebook, TikTok and YouTube. Those sites have their own privacy policies, and we're not responsible for how they handle your information."
+    },
+    {
+      "kind": "h",
+      "text": "How long we keep it"
+    },
+    {
+      "kind": "p",
+      "text": "We keep messages for as long as we need them to answer you and to stay in touch about what you asked. You can ask us to delete them at any time."
+    },
+    {
+      "kind": "h",
+      "text": "Your choices"
+    },
+    {
+      "kind": "p",
+      "text": "You can ask us what information we hold about you, ask us to correct it, or ask us to delete it. Contact us through our [contact page](/contact) or by email at [everydayyogijourney@gmail.com](link:email), and we'll respond within a reasonable time. We follow the privacy laws that apply to us, including the laws of the State of Florida."
+    },
+    {
+      "kind": "h",
+      "text": "Children"
+    },
+    {
+      "kind": "p",
+      "text": "This site is meant for adults. It isn't directed to children under 13, and we don't knowingly collect information from them. If you believe a child has sent us information, contact us and we'll delete it."
+    },
+    {
+      "kind": "h",
+      "text": "Changes to this policy"
+    },
+    {
+      "kind": "p",
+      "text": "If we change this policy, we'll post the new version on this page and update the date below."
+    },
+    {
+      "kind": "h",
+      "text": "Contact"
+    },
+    {
+      "kind": "p",
+      "text": "Questions about privacy? Use our [contact page](/contact) or email [everydayyogijourney@gmail.com](link:email)."
+    }
+  ]
+}

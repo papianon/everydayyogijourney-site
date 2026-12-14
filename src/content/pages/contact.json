@@ -1,0 +1,72 @@
+{
+  "seo": {
+    "title": "Contact | Everyday Yogi Journey",
+    "description": "Ready to start the 90-Day Challenge, or have a question about retreats or workouts? Send us a message. We usually reply within 24 hours."
+  },
+  "hero": {
+    "eyebrow": "Let's connect",
+    "heading": "Begin your journey today",
+    "lede": "Ready to start, or have a question? We're here to guide you."
+  },
+  "form": {
+    "heading": "Send us a message",
+    "note": "We usually reply within 24 hours.",
+    "nameLabel": "Full name",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "optional": "(optional)",
+    "interestsLabel": "I'm interested in",
+    "interests": [
+      {
+        "id": "challenge",
+        "label": "90-Day Challenge"
+      },
+      {
+        "id": "full-workouts",
+        "label": "Full Workouts"
+      },
+      {
+        "id": "lifestyle",
+        "label": "Yogi Lifestyle"
+      },
+      {
+        "id": "retreats",
+        "label": "Retreats"
+      },
+      {
+        "id": "question",
+        "label": "General question"
+      }
+    ],
+    "messageLabel": "Message",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message is on its way. We'll be in touch soon.",
+    "error": "Sorry, your message couldn't be sent. Please try again in a moment, or email us instead.",
+    "invalid": "Please fill in your name and a valid email address."
+  },
+  "side": {
+    "eyebrow": "Get in touch",
+    "heading": "We'd love to hear from you",
+    "email": "Email us at [everydayyogijourney@gmail.com](link:email)",
+    "faqHeading": "Common questions",
+    "faqs": [
+      {
+        "q": "How do I start the 90-Day Challenge?",
+        "a": "Open the [Video Library](/challenge-videos) and press Day 1. Everything is free and ready straight away."
+      },
+      {
+        "q": "What equipment do I need?",
+        "a": "Just a yoga mat and comfortable clothing. Props are optional."
+      },
+      {
+        "q": "Can beginners join?",
+        "a": "Absolutely. Every session includes modifications for all levels."
+      },
+      {
+        "q": "How long are the workouts?",
+        "a": "Most daily practices run about 10 to 25 minutes, including the closing meditation."
+      }
+    ]
+  }
+}

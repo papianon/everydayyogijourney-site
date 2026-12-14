@@ -1,0 +1,15 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Cta from "../components/Cta.astro";
+import { getSiteData } from "../lib/site";
+const site = await getSiteData();
+const nf = site.notFound;
+---
+<Layout title={nf.seo.title} description={nf.seo.description} noindex>
+  <div class="page-hero" style="min-height:76vh;display:flex;align-items:center"><div class="wrap">
+    <span class="eyebrow">404</span>
+    <h1>{nf.heading}</h1>
+    <p>{nf.text}</p>
+    <div class="btns" style="margin-top:28px"><Cta cta={nf.cta} links={site.links as Record<string, string>} /></div>
+  </div></div>
+</Layout>

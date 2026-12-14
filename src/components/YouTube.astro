@@ -1,0 +1,15 @@
+---
+// Click-to-load YouTube facade: a real link + a poster served from this site (works without JS, crawlable);
+// src/scripts/site.ts swaps in a youtube-nocookie player on click. Nothing loads from YouTube until then.
+import { Image } from "astro:assets";
+import { images, type ImageKey } from "../lib/images";
+interface Props { id: string; title: string; poster: string; class?: string }
+const { id, title, poster, class: cls = "" } = Astro.props;
+if (!/^[A-Za-z0-9_-]{11}$/.test(id)) throw new Error(`Bad YouTube id: ${id}`);
+const src = images[poster as ImageKey];
+if (!src) throw new Error(`Unknown image key: ${poster}`);
+---
+<a class:list={["vid", cls]} href={`https://www.youtube.com/watch?v=${id}`} data-yt={id} data-title={title} data-class={cls} aria-label={`Play: ${title}`}>
+  <Image src={src} alt="" widths={[480, 960]} sizes="(max-width: 940px) 100vw, 50vw" loading="lazy" decoding="async" />
+  <span class="play" aria-hidden="true"></span>
+</a>

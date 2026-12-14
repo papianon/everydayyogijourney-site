@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Yogi Retreats with Derek: Coming Soon | Everyday Yogi Journey",
+    "description": "Immersive days of yoga, breath and stillness with Derek McNulty, away from everyday noise. Register your interest."
+  },
+  "hero": {
+    "eyebrow": "Coming soon",
+    "heading": "Yogi retreats with Derek",
+    "lede": "Immersive days of practice, breath and stillness, away from everyday noise.",
+    "ctas": [
+      {
+        "label": "Register your interest",
+        "href": "/contact?i=retreats"
+      },
+      {
+        "label": "Explore the lifestyle",
+        "href": "/yogi-lifestyle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "seo": {
+    "title": "The Yogi Lifestyle: Breath, Sound & Meditation | Everyday Yogi Journey",
+    "description": "Yoga is a way of being: breathwork, sound therapy, meditation, the four pillars and the Eight Limbs of yogic living. Try a round of box breathing now."
+  },
+  "hero": {
+    "eyebrow": "The yogi lifestyle",
+    "heading": "Yoga is not something you do.\n{It's a way of being.}",
+    "lede": "From your first breath on the mat to a life lived with full intention.",
+    "chips": [
+      "Breathwork",
+      "Sound therapy",
+      "Meditation",
+      "Philosophy",
+      "Holistic living"
+    ]
+  },
+  "path": {
+    "eyebrow": "The path",
+    "heading": "What is the yogi lifestyle?",
+    "lede": "Yoga means “union”: body, mind and spirit joined into one flowing whole. It isn't reserved for people who can hold a perfect pose. It belongs to anyone willing to move with intention and live with awareness.",
+    "cards": [
+      {
+        "heading": "For the curious beginner",
+        "text": "It starts with showing up. You learn to breathe with intention, listen to your body and find stillness in motion. Every small step is the practice."
+      },
+      {
+        "heading": "For the growing practitioner",
+        "text": "Yoga moves off the mat. Stillness in a hard pose becomes stillness in a hard moment at work or at home."
+      },
+      {
+        "heading": "For the devoted yogi",
+        "text": "The Eight Limbs, the Yamas and Niyamas, the Yoga Sutras, sound and meditation: living by design rather than by default."
+      }
+    ],
+    "spectrumHeading": "The practitioner spectrum",
+    "spectrum": [
+      {
+        "heading": "Class attendee",
+        "text": "Showing up, learning postures, building body awareness"
+      },
+      {
+        "heading": "Daily practitioner",
+        "text": "A steady mat practice, exploring breathwork and meditation"
+      },
+      {
+        "heading": "Lifestyle yogi",
+        "text": "Philosophy, mindful living and holistic wellness"
+      },
+      {
+        "heading": "Devoted yogi",
+        "text": "Sound therapy, ancient texts and an intentionally designed life"
+      }
+    ]
+  },
+  "pillars": {
+    "eyebrow": "Foundation",
+    "heading": "The four pillars of yogic life",
+    "lede": "Body, breath, mind and life: each one deepens the others.",
+    "items": [
+      {
+        "chip": "Body",
+        "heading": "Asana",
+        "text": "Postures that build strength, flexibility and balance, and prepare the body for stillness."
+      },
+      {
+        "chip": "Breath",
+        "heading": "Pranayama",
+        "text": "Breath is life force. Regulating it calms stress, builds energy and anchors awareness."
+      },
+      {
+        "chip": "Mind",
+        "heading": "Dhyana",
+        "text": "Meditation: watching thoughts without becoming them, so you respond instead of react."
+      },
+      {
+        "chip": "Life",
+        "heading": "Dharma",
+        "text": "The Yamas and Niyamas: truthfulness, non-harm, contentment and discipline, a roadmap for life."
+      }
+    ]
+  },
+  "breath": {
+    "eyebrow": "Pranayama",
+    "heading": "The art of breathwork",
+    "lede": "Every tradition in yoga agrees: the breath is the bridge between body, mind and spirit. Try a round right now.",
+    "techniques": [
+      {
+        "name": "Box breathing",
+        "sanskrit": "Sama Vritti",
+        "steps": "Inhale for 4. Hold for 4. Exhale for 4. Hold empty for 4. Repeat 4 to 6 times.",
+        "benefits": "Focus · Grounding · Anxiety relief"
+      },
+      {
+        "name": "Ocean breath",
+        "sanskrit": "Ujjayi",
+        "steps": "Breathe through the nose with a slight narrowing at the back of the throat, like fogging a mirror. Listen for a soft ocean sound.",
+        "benefits": "Focus · Warmth · Calm"
+      },
+      {
+        "name": "Alternate nostril",
+        "sanskrit": "Nadi Shodhana",
+        "steps": "Close the right nostril, inhale left. Close the left, exhale right. Inhale right, close it, exhale left. That's one round. Do 5 to 10.",
+        "benefits": "Balance · Clarity · Stress relief"
+      },
+      {
+        "name": "Breath of fire",
+        "sanskrit": "Kapalabhati",
+        "steps": "Sit tall and inhale deeply. Then pump short, sharp exhales through the nose; let each inhale happen by itself. Start with 30.",
+        "benefits": "Energy · Clearing · Awakening"
+      }
+    ],
+    "orb": {
+      "ready": "Ready",
+      "in": "Breathe in",
+      "hold": "Hold",
+      "out": "Breathe out",
+      "wellDone": "Well done",
+      "hint": "Box breathing: 4 counts in, hold, out, hold.",
+      "start": "Start a round",
+      "stop": "Stop",
+      "again": "Another round"
+    }
+  },
+  "sound": {
+    "eyebrow": "Vibrational healing",
+    "heading": "Sound therapy",
+    "text": "In a sound bath you lie still while crystal bowls, gongs and chimes wash over you, easing the mind from alert into deep calm.",
+    "chips": [
+      "Reduces stress",
+      "Better sleep",
+      "Deeper meditation",
+      "Emotional release",
+      "Lower blood pressure",
+      "Calmer mind"
+    ],
+    "study": "A study in the *Journal of Evidence-Based Complementary & Alternative Medicine* found singing bowl meditation reduced tension, anger, fatigue and low mood. Beginners benefited most.",
+    "items": [
+      {
+        "heading": "Tibetan singing bowls",
+        "text": "Deep, rich tones felt as much as heard, rooted in centuries of Himalayan tradition.",
+        "more": [
+          "Crafted from multi-metal alloys, Tibetan bowls produce deep, rich, resonant tones felt as much as heard. Rooted in centuries of Himalayan tradition, their vibrations realign the body's energy centers and restore harmony between body, mind, and spirit."
+        ]
+      },
+      {
+        "heading": "Crystal singing bowls",
+        "text": "Clear, luminous tones, each tuned to a frequency for focused healing.",
+        "more": [
+          "Made from pure quartz crystal, these bowls produce a clear, luminous tone that resonates with the chakra system. Each bowl is tuned to a specific frequency, making them powerful tools for targeted healing and deep meditation."
+        ]
+      },
+      {
+        "heading": "Mantra & chanting",
+        "text": "From OM to personal affirmations, the voice becomes an instrument of meditation.",
+        "more": [
+          "In yoga philosophy, a mantra is a sacred sound or phrase whose repetition focuses the mind and raises vibrational consciousness. From the primordial OM to intention-specific affirmations, the voice becomes an instrument of meditation and healing."
+        ]
+      }
+    ]
+  },
+  "meditation": {
+    "eyebrow": "Inner practice",
+    "heading": "Find your still center",
+    "lede": "Meditation isn't the absence of thought. It's watching thoughts without being swept away.",
+    "items": [
+      {
+        "chip": "All levels",
+        "heading": "Mindfulness",
+        "sub": "Vipassana · present-moment awareness",
+        "text": "Notice the breath. When the mind wanders, return. That noticing is the practice.",
+        "more": [
+          "The foundational meditation practice. You observe the breath, body sensations, and thoughts without attachment or judgment. By coming back to the present again and again, you train the mind to rest in clarity rather than spin in distraction.",
+          "**How to begin:** Sit comfortably. Close your eyes. Focus on the natural rhythm of your breath. When the mind wanders — and it will — simply notice and return. That noticing is the practice."
+        ],
+        "time": "10–20 min daily"
+      },
+      {
+        "chip": "Beginner friendly",
+        "heading": "Guided",
+        "sub": "Visualization · the inner journey",
+        "text": "Let a voice carry you inward. Derek's daily meditations are made for this.",
+        "more": [
+          "A teacher's voice guides you through imagery, scenarios, or body-based awareness. Ideal for those who find silent sitting difficult, guided meditation builds the bridge between outer instruction and inner stillness — perfect for the 90-Day Challenge daily practice.",
+          "**How to begin:** Find a comfortable position. Use Derek's daily meditation videos to let a guide carry you inward. Simply listen and follow with an open, relaxed awareness."
+        ],
+        "time": "5–15 min daily"
+      },
+      {
+        "chip": "All levels",
+        "heading": "Mantra · Japa",
+        "sub": "The sacred repetition",
+        "text": "Repeat “So Hum” or “Om Shanti” in rhythm with the breath.",
+        "more": [
+          "Japa meditation uses the silent or audible repetition of a mantra — a sacred word or phrase — to anchor the mind and raise vibrational energy. From the primordial sound of OM to personalized affirmations aligned with your life's intention, mantra becomes the thread of focus.",
+          "**How to begin:** Choose a mantra — “So Hum” (I am that), “Om Shanti” (I am peace), or a personal affirmation. Repeat silently or aloud in rhythm with the breath for 10–20 minutes."
+        ],
+        "time": "15–20 min · 108 repetitions"
+      },
+      {
+        "chip": "Accessible to all",
+        "heading": "Yoga Nidra",
+        "sub": "Yogic sleep · the state between",
+        "text": "Rest awake in savasana while a guide moves your awareness through the body.",
+        "more": [
+          "Known as “yogic sleep,” yoga nidra guides you into the threshold between waking and sleeping — a profoundly regenerative state that activates the parasympathetic nervous system. One 30-minute session is said to equal 2–3 hours of ordinary rest.",
+          "**How to begin:** Lie in savasana. A guide leads you through a rotation of awareness across the body. Your only task is to remain awake in stillness and follow without effort."
+        ],
+        "time": "25–45 min · 3–4× a week"
+      }
+    ],
+    "guided": {
+      "heading": "90 days of guided meditations",
+      "text": "Each day of the 90-Day Challenge includes a meditation aligned with the daily theme and Derek's book, *A Life by Design*. Find your still center, one intentional day at a time.",
+      "cta": {
+        "label": "Explore the challenge →",
+        "href": "/challenge-videos",
+        "gate": true
+      }
+    }
+  },
+  "limbs": {
+    "eyebrow": "Patanjali's Ashtanga",
+    "heading": "The Eight Limbs of yogic living",
+    "lede": "Not a ladder to climb but a garden to tend: eight practices, each enriching the others.",
+    "items": [
+      {
+        "name": "Yama",
+        "sub": "Ethical disciplines",
+        "text": "Non-harm, truthfulness, non-stealing, moderation, non-possessiveness."
+      },
+      {
+        "name": "Niyama",
+        "sub": "Personal observances",
+        "text": "Purity, contentment, discipline, self-study, surrender."
+      },
+      {
+        "name": "Asana",
+        "sub": "Physical postures",
+        "text": "Strengthens the body and creates the ease to sit in stillness."
+      },
+      {
+        "name": "Pranayama",
+        "sub": "Breath extension",
+        "text": "Regulating life force, the bridge from outer to inner practice."
+      },
+      {
+        "name": "Pratyahara",
+        "sub": "Sense withdrawal",
+        "text": "Turning attention inward: the first threshold of meditation."
+      },
+      {
+        "name": "Dharana",
+        "sub": "Concentration",
+        "text": "Holding the mind steady on a single point."
+      },
+      {
+        "name": "Dhyana",
+        "sub": "Meditation",
+        "text": "An effortless, unbroken flow of awareness."
+      },
+      {
+        "name": "Samadhi",
+        "sub": "Union",
+        "text": "Complete absorption. Not a destination but a homecoming."
+      }
+    ]
+  },
+  "readMore": "Read more",
+  "band": {
+    "heading": "Ready to build your practice?",
+    "text": "90 daily workouts, 4 settings, a guided meditation every day. All levels welcome.",
+    "cta": {
+      "label": "Begin the 90-Day Challenge →",
+      "href": "/challenge-videos",
+      "gate": true
+    }
+  }
+}

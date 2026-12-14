@@ -1,0 +1,21 @@
+---
+// The 3 legal pages (disclaimer, privacy, terms): content in src/content/pages/<id>.json as blocks.
+import Layout from "../layouts/Layout.astro";
+import PageHero from "./PageHero.astro";
+import Rich from "./Rich.astro";
+import { getSiteData, pageData } from "../lib/site";
+interface Props { id: "disclaimer" | "privacy" | "terms" }
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("legal", Astro.props.id);
+---
+<Layout title={p.seo.title} description={p.seo.description}>
+  <PageHero hero={p.hero} links={L} />
+  <section><div class="wrap legal">
+    {p.blocks.map((b: any) =>
+      b.kind === "h" ? <h2>{b.text}</h2>
+      : b.kind === "p" ? <p><Rich text={b.text} links={L} /></p>
+      : <ul>{b.items.map((i: string) => <li><Rich text={i} links={L} /></li>)}</ul>)}
+    <p class="updated">{p.updated}</p>
+  </div></section>
+</Layout>

@@ -1,0 +1,89 @@
+{
+  "seo": {
+    "title": "Video Library: 90 Daily Yoga Practices | Everyday Yogi Journey",
+    "description": "Choose today's practice: 90 free yoga videos with guided meditations. Filter by chapter, type or level, pick your setting and track your progress."
+  },
+  "hero": {
+    "eyebrow": "Video library",
+    "heading": "Choose today's practice",
+    "lede": "Filter by chapter, type or level, then pick your setting."
+  },
+  "chapters": [
+    "Preface",
+    "Vision",
+    "Words",
+    "Good or Bad",
+    "Time",
+    "The Journey",
+    "Attachment",
+    "Quitting",
+    "Intuition",
+    "Sleep",
+    "The Vortex",
+    "Forgiveness",
+    "How to Apologize",
+    "Perfection",
+    "Vulnerability",
+    "Mirroring",
+    "Vision Boards",
+    "Friendships",
+    "Yes...and",
+    "Mind Body Spirit",
+    "Love the Work",
+    "Newness",
+    "Everyday Yogi Journey",
+    "The Quiet Arrival"
+  ],
+  "progress": {
+    "of": "{n} of {total} days done",
+    "saved": "Your progress is saved on this device",
+    "continue": "Continue: Day {day} →",
+    "allDone": "All done! 🎉"
+  },
+  "filters": {
+    "search": "Search by title or intention…",
+    "chapters": "All chapters",
+    "types": "All types",
+    "levels": "All levels",
+    "all": "All days",
+    "todo": "Not done yet",
+    "done": "Done",
+    "count": "{n} of {total}",
+    "none": "No practices match.",
+    "clear": "Clear filters"
+  },
+  "card": {
+    "day": "Day {day}",
+    "min": "min",
+    "done": "✓ Done",
+    "soon": "Video coming soon"
+  },
+  "envs": [
+    {
+      "env": "beach",
+      "label": "🌊 Beach"
+    },
+    {
+      "env": "meadow",
+      "label": "🌿 Meadow"
+    },
+    {
+      "env": "waterfall",
+      "label": "💧 Waterfall"
+    },
+    {
+      "env": "kaleidoscope",
+      "label": "✨ Kaleidoscope"
+    }
+  ],
+  "modal": {
+    "close": "Close video",
+    "dayOf": "Day {day} of 90 · {chapter}",
+    "intention": "Intention",
+    "soonHeading": "Coming soon",
+    "soonText": "This day's video is on its way.",
+    "finished": "I finished this practice",
+    "previous": "← Previous",
+    "next": "Next day →"
+  }
+}

@@ -1,0 +1,91 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Rich from "../components/Rich.astro";
+import Cta from "../components/Cta.astro";
+import Band from "../components/Band.astro";
+import PageHero from "../components/PageHero.astro";
+import { getSiteData, pageData } from "../lib/site";
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("lifestyle", "lifestyle");
+const b = p.breath;
+---
+<Layout title={p.seo.title} description={p.seo.description}>
+  <PageHero hero={p.hero} links={L}>
+    <div style="margin-top:22px">{p.hero.chips.map((c: string) => <span class="chip">{c}</span>)}</div>
+  </PageHero>
+
+  <section><div class="wrap">
+    <div class="grid2" style="align-items:start">
+      <div class="reveal"><span class="eyebrow">{p.path.eyebrow}</span><h2>{p.path.heading}</h2><p class="lead">{p.path.lede}</p></div>
+      <div class="reveal">
+        {p.path.cards.map((c: any, i: number) => <div class="card" style={i < p.path.cards.length - 1 ? "margin-bottom:14px" : undefined}><h3 style="font-size:24px">{c.heading}</h3><p class="m0"><Rich text={c.text} links={L} /></p></div>)}
+      </div>
+    </div>
+    <h3 style="margin:70px 0 20px;text-align:center" class="reveal">{p.path.spectrumHeading}</h3>
+    <div class="spectrum reveal">{p.path.spectrum.map((s: any) => <div><h4>{s.heading}</h4><p class="small"><Rich text={s.text} links={L} /></p></div>)}</div>
+  </div></section>
+
+  <section class="soft"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">{p.pillars.eyebrow}</span><h2>{p.pillars.heading}</h2><p class="lead" style="margin:0 auto">{p.pillars.lede}</p></div>
+    <div class="grid4">{p.pillars.items.map((it: any) => <div class="card reveal"><span class="chip">{it.chip}</span><h3>{it.heading}</h3><p class="small"><Rich text={it.text} links={L} /></p></div>)}</div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="grid2" style="align-items:start">
+      <div class="reveal"><span class="eyebrow">{b.eyebrow}</span><h2>{b.heading}</h2><p class="lead">{b.lede}</p>
+        <div class="tabs" role="tablist" aria-label={b.heading}>
+          {b.techniques.map((t: any, i: number) => <button type="button" role="tab" id={`bt-${i}`} aria-controls={`bp-${i}`} aria-selected={i === 0 ? "true" : "false"} tabindex={i === 0 ? 0 : -1}>{t.name}</button>)}
+        </div>
+        {b.techniques.map((t: any, i: number) => (
+          <div class:list={["panel", { on: i === 0 }]} role="tabpanel" id={`bp-${i}`} aria-labelledby={`bt-${i}`} hidden={i !== 0}>
+            <p style="font-family:var(--serif);font-size:22px;color:var(--teal);margin:0">{t.sanskrit}</p><p>{t.steps}</p><p class="small">{t.benefits}</p>
+          </div>
+        ))}
+      </div>
+      <div class="card reveal breath" style="background:var(--mist)">
+        <div class="orb" id="orb" aria-live="polite">{b.orb.ready}</div>
+        <p class="small" style="margin-top:26px;text-align:center">{b.orb.hint}</p>
+        <button class="btn btn-main" type="button" id="bbtn" data-orb={JSON.stringify(b.orb)}>{b.orb.start}</button>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="mist"><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">{p.sound.eyebrow}</span><h2>{p.sound.heading}</h2>
+      <p>{p.sound.text}</p>
+      <div>{p.sound.chips.map((c: string) => <span class="chip">{c}</span>)}</div>
+      <p class="small" style="margin-top:18px"><Rich text={p.sound.study} links={L} /></p></div>
+    <div class="grid2" style="gap:14px;grid-template-columns:1fr">
+      {p.sound.items.map((it: any) => (
+        <div class="card reveal"><h3 style="font-size:24px">{it.heading}</h3><p class="small"><Rich text={it.text} links={L} /></p>
+          <details class="more"><summary>{p.readMore}<span class="sr-only">: {it.heading}</span></summary>{it.more.map((m: string) => <p class="small"><Rich text={m} links={L} /></p>)}</details></div>
+      ))}
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">{p.meditation.eyebrow}</span><h2>{p.meditation.heading}</h2><p class="lead" style="margin:0 auto">{p.meditation.lede}</p></div>
+    <div class="grid4">
+      {p.meditation.items.map((it: any) => (
+        <div class="card reveal"><span class="chip">{it.chip}</span><h3 style="font-size:24px">{it.heading}</h3><p class="small" style="margin-top:-4px"><i>{it.sub}</i></p><p class="small"><Rich text={it.text} links={L} /></p>
+          <details class="more"><summary>{p.readMore}<span class="sr-only">: {it.heading}</span></summary>{it.more.map((m: string) => <p class="small"><Rich text={m} links={L} /></p>)}</details>
+          <p class="small"><b>{it.time}</b></p></div>
+      ))}
+    </div>
+    <div class="card reveal" style="margin-top:26px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:var(--mist);border:0">
+      <div style="flex:1;min-width:260px"><h3 style="font-size:26px">{p.meditation.guided.heading}</h3><p class="small" style="margin:0"><Rich text={p.meditation.guided.text} links={L} /></p></div>
+      <Cta cta={p.meditation.guided.cta} links={L} />
+    </div>
+  </div></section>
+
+  <section class="dark"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px"><span class="eyebrow">{p.limbs.eyebrow}</span><h2>{p.limbs.heading}</h2><p style="max-width:640px;margin:0 auto">{p.limbs.lede}</p></div>
+    <div class="limbs">{p.limbs.items.map((l: any, i: number) => <div class="limb"><b>{i + 1}</b><h3>{l.name}</h3><small>{l.sub}</small><p>{l.text}</p></div>)}</div>
+  </div></section>
+
+  <Band band={p.band} links={L} />
+  <script>
+    import "../scripts/lifestyle";
+  </script>
+</Layout>

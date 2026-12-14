@@ -1,0 +1,60 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Img from "../components/Img.astro";
+import Rich from "../components/Rich.astro";
+import Cta from "../components/Cta.astro";
+import Band from "../components/Band.astro";
+import YouTube from "../components/YouTube.astro";
+import { getSiteData, pageData, linkAttrs } from "../lib/site";
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("home", "home");
+const jsonld = [{ "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: new URL("/", Astro.site).href }];
+---
+<Layout title={p.seo.title} description={p.seo.description} jsonld={jsonld}>
+  <div class="hero">
+    <div class="bg"><Img image={p.hero.image} eager widths={[800, 1280, 1920]} sizes="100vw" /></div>
+    <div class="wrap">
+      <span class="eyebrow" style="color:#9be8df">{p.hero.eyebrow}</span>
+      <h1><Rich text={p.hero.heading} links={L} /></h1>
+      <p>{p.hero.lede}</p>
+      <div class="btns">
+        {p.hero.ctas.map((c: any, i: number) => <Cta cta={c} links={L} class={i ? "btn btn-ghost" : "btn btn-main"} />)}
+      </div>
+      {p.hero.stats.length > 0 && <div class="meta">{p.hero.stats.map((s: any) => <div><b>{s.value}</b>{s.label}</div>)}</div>}
+    </div>
+  </div>
+
+  <section><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">{p.welcome.eyebrow}</span><h2><Rich text={p.welcome.heading} links={L} /></h2>
+      <p class="lead"><Rich text={p.welcome.lede} links={L} /></p>
+      <ul class="check">{p.welcome.checks.map((c: string) => <li><Rich text={c} links={L} /></li>)}</ul>
+      <Cta cta={p.welcome.cta} links={L} class="btn btn-line" /></div>
+    <div class="reveal"><YouTube id={p.welcome.video.id} title={p.welcome.video.title} poster={p.welcome.video.poster} /></div>
+  </div></section>
+
+  <section class="soft"><div class="wrap">
+    <div style="text-align:center;margin-bottom:50px" class="reveal"><span class="eyebrow">{p.paths.eyebrow}</span><h2>{p.paths.heading}</h2></div>
+    <div class="grid3">
+      {p.paths.items.map((it: any) => (
+        <a class="path reveal" {...linkAttrs(it.href, L)} data-gate={it.gate ? "1" : undefined}>
+          <Img image={it.image} widths={[400, 600]} sizes="(max-width: 940px) 100vw, 33vw" />
+          <div><h3>{it.heading}</h3><p>{it.text}</p><span>{it.go}</span></div>
+        </a>
+      ))}
+    </div>
+  </div></section>
+
+  <section><div class="wrap grid2">
+    <div class="portrait reveal"><Img image={p.guide.image} widths={[400, 600, 900, 1200]} /></div>
+    <div class="reveal"><span class="eyebrow">{p.guide.eyebrow}</span><h2>{p.guide.heading}</h2>
+      <p style="font-family:var(--serif);font-size:22px;color:var(--teal);margin-top:-6px">{p.guide.subtitle}</p>
+      {p.guide.paragraphs.map((t: string) => <p><Rich text={t} links={L} /></p>)}
+      {p.guide.stats.length > 0 && <div class="grid3" style="gap:18px;margin-top:30px">{p.guide.stats.map((s: any) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}</div>}
+    </div>
+  </div></section>
+
+  <section class="dark tight"><div class="wrap"><p class="quote reveal">{p.quote}</p></div></section>
+
+  <Band band={p.band} links={L} />
+</Layout>

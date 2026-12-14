@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everyday Yogi Journey | Design preview v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#101c38; --navy:#1d2f5c; --teal:#0a7ea4; --teal-ink:#086b8c; --aqua:#2ec4b6; --aqua-soft:#d7f3ef;
+  --mist:#eef5f7; --sand:#f8f4ee; --sun:#f0a35e; --coral:#e7836f; --ink:#1c2a3a; --ink2:#55657a; --line:#dfe7ec;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:Inter,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --r:18px; --shadow:0 18px 50px rgba(16,28,56,.12);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block} a{color:var(--teal)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0 0 .4em;color:var(--navy)}
+h1{font-size:clamp(44px,7vw,92px)} h2{font-size:clamp(34px,4.6vw,58px)} h3{font-size:28px}
+em.hl{font-style:italic;color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--teal-ink);font-weight:600;margin-bottom:14px;display:block}
+.lead{font-size:20px;color:var(--ink2);max-width:640px}
+section{padding:110px 0} .tight{padding:70px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:linear-gradient(135deg,var(--teal),var(--aqua));color:#fff;box-shadow:0 10px 30px rgba(10,126,164,.35)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(6px)}
+.btn-line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+/* preview ribbon */
+.ribbon{background:var(--night);color:#cfe9ef;font-size:13px;text-align:center;padding:7px 12px}
+.ribbon b{color:#fff}
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.nav.solid{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:28px;flex-shrink:0}
+.logo img{width:44px;height:44px;border-radius:11px}
+.logo span{font-family:var(--serif);font-size:23px;color:var(--navy);font-weight:600;letter-spacing:.01em}
+.over .logo span,.over .menu a{color:#fff}
+.menu{display:flex;gap:28px;align-items:center}
+.menu a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;opacity:.85;white-space:nowrap}
+.menu a.on{opacity:1;color:var(--teal)} .over .menu a.on{color:#fff;border-bottom:1.5px solid var(--aqua)}
+.menu .btn{padding:10px 20px;font-size:14px;color:#fff}
+.burger{display:none;background:none;border:0;font-size:28px;color:inherit;cursor:pointer}
+@media(max-width:1200px){.menu{display:none}.burger{display:block;color:var(--navy)}.over .burger{color:#fff}
+  .menu.open{display:flex;position:fixed;inset:0;background:var(--night);flex-direction:column;justify-content:center;gap:26px;z-index:60}
+  .menu.open a{color:#fff;font-size:22px} .menu.open .close{position:absolute;top:22px;right:26px;font-size:34px;color:#fff;background:none;border:0}}
+.menu .close{display:none} .menu.open .close{display:block}
+/* hero */
+.hero{position:relative;min-height:92vh;margin-top:-78px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 40%;transform:scale(1.05);animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translateY(-12px)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(16,28,56,.88) 0%,rgba(16,28,56,.55) 45%,rgba(16,28,56,.1) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:90px}
+.hero h1{color:#fff} .hero h1 em{color:#9be8df;font-style:italic}
+.hero p{font-size:20px;max-width:560px;color:#e3eef3;margin:0 0 34px}
+.hero .meta{display:flex;gap:30px;margin-top:54px;flex-wrap:wrap;font-size:14px;color:#cfe3ea}
+.hero .meta b{display:block;font-family:var(--serif);font-size:34px;color:#fff;font-weight:500}
+.page-hero{background:linear-gradient(160deg,var(--night),var(--navy) 60%,#1f5f7d);color:#fff;padding:150px 0 90px;margin-top:-78px;position:relative;overflow:hidden}
+.page-hero h1{color:#fff;font-size:clamp(42px,6vw,76px)} .page-hero p{color:#d5e6ee;font-size:20px;max-width:660px}
+.page-hero .eyebrow{color:#9be8df}
+.page-hero::before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(46,196,182,.35),transparent 65%)}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:940px){.grid3,.grid2,.grid4{grid-template-columns:1fr;gap:28px} section{padding:76px 0}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.path{position:relative;border-radius:22px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.path img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.path:hover img{transform:scale(1.06)}
+.path::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(16,28,56,.9))}
+.path div{position:relative;z-index:2;padding:30px}
+.path h3{color:#fff;font-size:32px} .path p{margin:0 0 12px;color:#dbe8ee;font-size:15.5px} .path span{font-weight:600;color:#9be8df;font-size:14.5px}
+.soft{background:var(--sand)} .mist{background:var(--mist)}
+.dark{background:var(--night);color:#d5e3ea} .dark h2,.dark h3{color:#fff} .dark .eyebrow{color:#9be8df}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.2vw,40px);line-height:1.3;color:var(--navy);max-width:880px;margin:0 auto;text-align:center}
+.dark .quote{color:#fff}
+.stat b{font-family:var(--serif);font-size:56px;font-weight:500;color:var(--teal);display:block;line-height:1}
+.stat span{color:var(--ink2);font-size:15px}
+.portrait{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.portrait::after{content:"";position:absolute;inset:auto -30px -30px auto;width:180px;height:180px;background:var(--aqua-soft);border-radius:50%;z-index:-1}
+.video{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.check{list-style:none;padding:0;margin:20px 0}
+.check li{padding-left:34px;position:relative;margin:12px 0}
+.check li::before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--aqua-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%230a7ea4' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.steps{counter-reset:s} .step{counter-increment:s}
+.step::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:44px;color:var(--aqua);display:block;line-height:1;margin-bottom:12px}
+.chip{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--mist);color:var(--teal-ink);font-size:12.5px;font-weight:600;margin:0 6px 6px 0}
+.cta-band{background:linear-gradient(120deg,var(--teal),var(--aqua));color:#fff;border-radius:28px;padding:64px;text-align:center;position:relative;overflow:hidden}
+.cta-band h2{color:#fff} .cta-band p{color:#e8fbf8;font-size:19px;max-width:620px;margin:0 auto 28px}
+.cta-band .btn{background:#fff;color:var(--teal)}
+@media(max-width:700px){.cta-band{padding:40px 24px}}
+/* library */
+.lib-top{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:26px}
+.progress{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 20px 8px 8px}
+.ring{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:13px;color:var(--navy)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;position:sticky;top:86px;z-index:20;box-shadow:0 8px 30px rgba(16,28,56,.06)}
+.filters select,.filters input{font:inherit;font-size:15px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-width:0}
+.filters input{flex:1;min-width:180px}
+.filters .count{align-self:center;color:var(--ink2);font-size:14px;margin-left:auto;padding:0 6px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-top:26px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;padding:0;font:inherit;color:inherit}
+.vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.vthumb{aspect-ratio:16/10;background:linear-gradient(135deg,var(--navy),var(--teal));position:relative;overflow:hidden}
+.vthumb img{width:100%;height:100%;object-fit:cover}
+.vthumb .dur{position:absolute;right:10px;bottom:10px;background:rgba(16,28,56,.8);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
+.vthumb .done{position:absolute;left:10px;top:10px;background:var(--aqua);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.vthumb .soon{position:absolute;inset:0;display:grid;place-items:center;background:rgba(16,28,56,.6);color:#fff;font-weight:600;font-size:14px}
+.vbody{padding:16px 18px 18px}
+.vbody .day{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-ink);font-weight:600}
+.vbody h4{margin:4px 0 8px;font-family:var(--serif);font-size:23px;font-weight:500;color:var(--navy);line-height:1.15}
+.vbody .tags{font-size:13px;color:var(--ink2)}
+.empty{text-align:center;padding:60px;color:var(--ink2);grid-column:1/-1}
+@media(max-width:600px){.vgrid{grid-template-columns:1fr 1fr;gap:12px}.vbody{padding:10px 12px 12px}.vbody h4{font-size:18px}.vbody .tags{font-size:12px}.vthumb .dur{font-size:11px;right:6px;bottom:6px}.filters{position:static}}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,18,36,.78);backdrop-filter:blur(6px);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.mbox{background:#fff;border-radius:24px;max-width:980px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.mbox .x{position:absolute;right:14px;top:12px;background:var(--mist);border:0;width:40px;height:40px;border-radius:50%;font-size:22px;cursor:pointer;z-index:3}
+.mhead{height:60px;display:flex;align-items:center;padding:0 70px 0 24px;font-weight:600;color:var(--navy);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{aspect-ratio:16/9;background:#000;position:relative}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player .none{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:20px}
+.envs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.envs button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;cursor:pointer}
+.envs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.envs button:disabled{opacity:.4;cursor:not-allowed}
+.minfo{padding:22px 30px 30px}
+.mrow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.small{font-size:14px;color:var(--ink2)}
+.disc{max-width:620px;padding:36px}
+.disc label{display:flex;gap:12px;align-items:flex-start;margin:20px 0;font-size:15.5px;cursor:pointer}
+.disc input{width:20px;height:20px;margin-top:3px;accent-color:var(--teal)}
+/* breath */
+.breath{display:grid;place-items:center;padding:30px}
+.orb{width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9be8df,var(--teal));box-shadow:0 0 0 18px rgba(46,196,182,.12),0 0 80px rgba(46,196,182,.5);display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:30px;transition:transform 4s ease-in-out;transform:scale(.72)}
+.orb.big{transform:scale(1)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{font:inherit;font-size:15px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;cursor:pointer}
+.tabs button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.panel{display:none}.panel.on{display:block}
+.limbs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:940px){.limbs{grid-template-columns:1fr 1fr}}
+.limb{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px}
+.limb b{font-family:var(--serif);color:#9be8df;font-size:36px;font-weight:500;display:block;line-height:1}
+.limb h4{color:#fff;margin:8px 0 2px;font-size:17px} .limb small{color:#9fb6c4;display:block;margin-bottom:8px} .limb p{font-size:14.5px;margin:0}
+.spectrum{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.spectrum div{padding:26px;background:#fff;border-right:1px solid var(--line)} .spectrum div:last-child{border:0}
+.spectrum div:nth-child(2){background:#f4fafb}.spectrum div:nth-child(3){background:#e9f6f6}.spectrum div:nth-child(4){background:#dcf1ef}
+@media(max-width:940px){.spectrum{grid-template-columns:1fr}.spectrum div{border-right:0;border-bottom:1px solid var(--line)}}
+/* forms */
+.form{display:grid;gap:16px}
+.form label{font-size:14px;font-weight:600;color:var(--navy);display:block;margin-bottom:6px}
+.form input,.form textarea{width:100%;font:inherit;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.form input:focus,.form textarea:focus,.filters select:focus,.filters input:focus{outline:2px solid var(--aqua);border-color:transparent}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;cursor:pointer}
+.pick button.on{background:var(--aqua-soft);border-color:var(--aqua);color:var(--navy);font-weight:600}
+.ok{background:var(--aqua-soft);border-radius:14px;padding:18px;color:var(--navy);display:none}
+details.more summary{cursor:pointer;color:var(--teal-ink);font-weight:600;font-size:14px;margin:4px 0}
+details.faq{border-bottom:1px solid var(--line);padding:18px 0}
+details.faq summary{cursor:pointer;font-weight:600;font-size:17.5px;color:var(--navy);list-style:none;display:flex;justify-content:space-between}
+details.faq summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1} details.faq[open] summary::after{content:"–"}
+details.faq p{margin:10px 0 0;color:var(--ink2)}
+.legal{max-width:820px} .legal h2{font-size:32px;margin-top:40px} .legal li{margin:6px 0}
+/* footer */
+footer{background:var(--night);color:#9fb6c4;padding:80px 0 40px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+@media(max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+footer h5{color:#fff;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+footer a{color:#9fb6c4;text-decoration:none;display:block;margin:7px 0} footer a:hover{color:#fff}
+footer .logo span{color:#fff}
+.social{display:flex;gap:12px;margin-top:20px} .social a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;margin:0;font-size:13px;font-weight:600}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.page{display:none}.page.on{display:block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Design preview v1</b> · New look for everydayyogijourney.com · Click around: every page works. Forms don't send anything yet.</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#/"><img src="__IMG_LOGO__" alt=""><span>Everyday Yogi Journey</span></a>
+  <nav class="menu" id="menu">
+    <button class="close" aria-label="Close menu" onclick="menu(false)">×</button>
+    <a href="#/" data-p="home">Home</a>
+    <a href="#/challenge" data-p="challenge">90-Day Challenge</a>
+    <a href="#/library" data-p="library">Video Library</a>
+    <a href="#/lifestyle" data-p="lifestyle">Yogi Lifestyle</a>
+    <a href="#/workouts" data-p="workouts">Full Workouts</a>
+    <a href="#/retreat" data-p="retreat">Retreats</a>
+    <a href="#/store" data-p="store">Store</a>
+    <a class="btn btn-main" href="#/contact" data-p="contact">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-controls="menu" aria-expanded="false" onclick="menu(true)">☰</button>
+</div></header>
+
+<main>
+<!-- ============ HOME ============ -->
+<div class="page" id="p-home">
+  <div class="hero"><div class="bg" style="background-image:url('__IMG_HERO__')"></div>
+    <div class="wrap">
+      <span class="eyebrow" style="color:#9be8df">Free 90-day yoga challenge</span>
+      <h1>Begin your<br><em>everyday yogi</em> journey</h1>
+      <p>Guided yoga for every level, with a meditation at the end of every session. One intentional day at a time.</p>
+      <div class="btns"><a class="btn btn-main" href="#/challenge">Start the 90-Day Challenge →</a><a class="btn btn-ghost" href="#/library">Browse the videos</a></div>
+      <div class="meta"><div><b>90</b>daily practices</div><div><b>4</b>calming backdrops</div><div><b>24</b>chapters of intention</div><div><b>Free</b>for everyone</div></div>
+    </div>
+  </div>
+
+  <section><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">Welcome</span><h2>More than a workout. <em class="hl">A way of living.</em></h2>
+      <p class="lead">Each day pairs a yoga practice with an intention from Derek's book, <i>A Life by Design</i>, then closes with a guided meditation to settle your mind.</p>
+      <ul class="check"><li>Beginner to moderate. Modifications in every session.</li><li>Practise on the beach, in a meadow, by a waterfall or in a kaleidoscope.</li><li>All you need is a mat and comfortable clothes.</li></ul>
+      <a class="btn btn-line" href="#/challenge">How the challenge works</a></div>
+    <div class="video reveal"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/ebR_5x5RMFg" title="Everyday Yogi Journey: 90 Day Challenge intro" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  </div></section>
+
+  <section class="soft"><div class="wrap">
+    <div style="text-align:center;margin-bottom:50px" class="reveal"><span class="eyebrow">Explore your path</span><h2>Three ways to practise</h2></div>
+    <div class="grid3">
+      <a class="path reveal" href="#/challenge"><img src="__IMG_P1__" alt=""><div><h3>90-Day Challenge</h3><p>90 workouts and 90 guided meditations, each with 4 settings to match your mood.</p><span>Start the challenge →</span></div></a>
+      <a class="path reveal" href="#/workouts"><img src="__IMG_P2__" alt=""><div><h3>Full Workouts</h3><p>Longer sessions for a deeper practice, with guest instructors.</p><span>Coming soon →</span></div></a>
+      <a class="path reveal" href="#/lifestyle"><img src="__IMG_P3__" alt=""><div><h3>Yogi Lifestyle</h3><p>Breathwork, sound therapy, meditation and the philosophy behind it all.</p><span>Discover more →</span></div></a>
+    </div>
+  </div></section>
+
+  <section><div class="wrap grid2">
+    <div class="portrait reveal"><img src="__IMG_DEREK__" alt="Derek McNulty"></div>
+    <div class="reveal"><span class="eyebrow">Meet your guide</span><h2>Derek McNulty</h2>
+      <p style="font-family:var(--serif);font-size:22px;color:var(--teal);margin-top:-6px">Author, yogi and guide to intentional living</p>
+      <p>Born in Ireland, shaped by Europe and transformed in America, Derek has been an electrical technician, a pilot, a scuba instructor and a restaurateur. He reached the American dream and found something was still missing.</p>
+      <p>So he sold everything and spent three years driving across America, holding more than 16,000 conversations. From them came one realisation: we are a living trilogy of mind, body and spirit. When the three align, a fulfilled life follows.</p>
+      <p>That became <i>A Life by Design</i>, and this free 90-day challenge is its companion.</p>
+      <div class="grid3" style="gap:18px;margin-top:30px">
+        <div class="stat"><b>16,000+</b><span>conversations across America</span></div>
+        <div class="stat"><b>3</b><span>continents: Ireland, Europe, America</span></div>
+        <div class="stat"><b>1</b><span>mission: help you live by design</span></div>
+      </div></div>
+  </div></section>
+
+  <section class="dark tight"><div class="wrap"><p class="quote reveal">“A life by design is not a life without challenges. It is a life that meets every challenge with intention, breath and an unshakeable center.”</p></div></section>
+
+  <section><div class="wrap"><div class="cta-band reveal"><h2>Your first practice is waiting</h2><p>Day 1 takes about 14 minutes. Roll out your mat and begin.</p><a class="btn" href="#/library">Start Day 1 →</a></div></div></section>
+</div>
+
+<!-- ============ CHALLENGE ============ -->
+<div class="page" id="p-challenge">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">The 90-Day Challenge</span><h1>90 days to a practice<br>that stays with you</h1>
+    <p>24 chapters. 90 daily practices. Each one aligned with a chapter of <i>A Life by Design</i>, focused on intention, movement and growth.</p>
+    <div class="btns" style="margin-top:30px"><button class="btn btn-main" onclick="startChallenge()">Start the challenge →</button><a class="btn btn-ghost" href="#/library">See all 90 videos</a></div></div></div>
+
+  <section><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">What you'll experience</span><h2>Everything you need, <em class="hl">nothing you don't</em></h2>
+      <ul class="check"><li>90 guided yoga practices, each in 4 immersive settings</li><li>A daily intention from one of 24 chapters of Derek's book</li><li>A guided meditation to close every session</li><li>A gentle build from beginner to moderate</li><li>Track your progress as you go</li></ul></div>
+    <div class="grid2" style="gap:16px">
+      <div class="card reveal" style="text-align:center"><div style="font-size:34px">🌊</div><h3 style="font-size:24px">Beach</h3><p class="small">Waves and open sky</p></div>
+      <div class="card reveal" style="text-align:center"><div style="font-size:34px">🌿</div><h3 style="font-size:24px">Meadow</h3><p class="small">Grass and birdsong</p></div>
+      <div class="card reveal" style="text-align:center"><div style="font-size:34px">💧</div><h3 style="font-size:24px">Waterfall</h3><p class="small">Falling water</p></div>
+      <div class="card reveal" style="text-align:center"><div style="font-size:34px">✨</div><h3 style="font-size:24px">Kaleidoscope</h3><p class="small">Slow, shifting colour</p></div>
+    </div>
+  </div></section>
+
+  <section class="mist"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">The complete experience</span><h2>The book + the challenge</h2><p class="lead" style="margin:0 auto">A living, breathing companion to Derek's guide to conscious, intentional living.</p></div>
+    <div class="grid3 steps">
+      <div class="card step reveal"><h3>The book</h3><p>Mind, body and spirit alignment, drawn from 16,000 conversations across America.</p></div>
+      <div class="card step reveal"><h3>The challenge</h3><p>Puts those ideas into daily practice with 90 workouts for your living trilogy.</p></div>
+      <div class="card step reveal"><h3>Together</h3><p>A complete path to living by design, with clarity, intention and purpose.</p></div>
+    </div>
+    <div style="text-align:center;margin-top:36px"><a class="btn btn-line" href="https://www.amazon.com/dp/B0FYHVR348" target="_blank" rel="noopener">Get the book on Amazon ↗</a></div>
+  </div></section>
+
+  <section><div class="wrap"><div class="cta-band reveal"><h2>Ready to begin?</h2><p>90 videos · 4 settings · filter by chapter, type and level.</p><button class="btn" onclick="startChallenge()">Open the video library →</button></div></div></section>
+</div>
+
+<!-- ============ LIBRARY ============ -->
+<div class="page" id="p-library">
+  <div class="page-hero" style="padding-bottom:70px"><div class="wrap"><span class="eyebrow">Video library</span><h1>Choose today's practice</h1><p>Filter by chapter, type or level, then pick your setting.</p></div></div>
+  <section style="padding-top:40px"><div class="wrap">
+    <div class="lib-top">
+      <div class="progress"><div class="ring" id="ring">0%</div><div><b id="donecount">0 of 90 days</b><div class="small">Your progress is saved on this device</div></div></div>
+      <button class="btn btn-main" id="nextbtn" onclick="openNext()">Continue: Day 1 →</button>
+    </div>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search by title or intention…" aria-label="Search">
+      <select id="fch" aria-label="Chapter"></select>
+      <select id="fty" aria-label="Type"></select>
+      <select id="flv" aria-label="Level"></select>
+      <select id="fst" aria-label="Status"><option value="">All days</option><option value="todo">Not done yet</option><option value="done">Done</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
+  </div></section>
+</div>
+
+<!-- ============ LIFESTYLE ============ -->
+<div class="page" id="p-lifestyle">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">The yogi lifestyle</span><h1>Yoga is not something you do.<br><em style="color:#9be8df">It's a way of being.</em></h1>
+    <p>From your first breath on the mat to a life lived with full intention.</p>
+    <div style="margin-top:22px"><span class="chip">Breathwork</span><span class="chip">Sound therapy</span><span class="chip">Meditation</span><span class="chip">Philosophy</span><span class="chip">Holistic living</span></div></div></div>
+
+  <section><div class="wrap">
+    <div class="grid2" style="align-items:start">
+      <div class="reveal"><span class="eyebrow">The path</span><h2>What is the yogi lifestyle?</h2><p class="lead">Yoga means “union”: body, mind and spirit joined into one flowing whole. It isn't reserved for people who can hold a perfect pose. It belongs to anyone willing to move with intention and live with awareness.</p></div>
+      <div class="reveal">
+        <div class="card" style="margin-bottom:14px"><h3 style="font-size:24px">For the curious beginner</h3><p class="m0">It starts with showing up. You learn to breathe with intention, listen to your body and find stillness in motion. Every small step is the practice.</p></div>
+        <div class="card" style="margin-bottom:14px"><h3 style="font-size:24px">For the growing practitioner</h3><p>Yoga moves off the mat. Stillness in a hard pose becomes stillness in a hard moment at work or at home.</p></div>
+        <div class="card"><h3 style="font-size:24px">For the devoted yogi</h3><p>The Eight Limbs, the Yamas and Niyamas, the Yoga Sutras, sound and meditation: living by design rather than by default.</p></div>
+      </div>
+    </div>
+    <h3 style="margin:70px 0 20px;text-align:center" class="reveal">The practitioner spectrum</h3>
+    <div class="spectrum reveal">
+      <div><b>Class attendee</b><p class="small">Showing up, learning postures, building body awareness</p></div>
+      <div><b>Daily practitioner</b><p class="small">A steady mat practice, exploring breathwork and meditation</p></div>
+      <div><b>Lifestyle yogi</b><p class="small">Philosophy, mindful living and holistic wellness</p></div>
+      <div><b>Devoted yogi</b><p class="small">Sound therapy, ancient texts and an intentionally designed life</p></div>
+    </div>
+  </div></section>
+
+  <section class="soft"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">Foundation</span><h2>The four pillars of yogic life</h2><p class="lead" style="margin:0 auto">Body, breath, mind and life: each one deepens the others.</p></div>
+    <div class="grid4">
+      <div class="card reveal"><span class="chip">Body</span><h3>Asana</h3><p class="small">Postures that build strength, flexibility and balance, and prepare the body for stillness.</p></div>
+      <div class="card reveal"><span class="chip">Breath</span><h3>Pranayama</h3><p class="small">Breath is life force. Regulating it calms stress, builds energy and anchors awareness.</p></div>
+      <div class="card reveal"><span class="chip">Mind</span><h3>Dhyana</h3><p class="small">Meditation: watching thoughts without becoming them, so you respond instead of react.</p></div>
+      <div class="card reveal"><span class="chip">Life</span><h3>Dharma</h3><p class="small">The Yamas and Niyamas: truthfulness, non-harm, contentment and discipline, a roadmap for life.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="grid2" style="align-items:start">
+      <div class="reveal"><span class="eyebrow">Pranayama</span><h2>The art of breathwork</h2><p class="lead">Every tradition in yoga agrees: the breath is the bridge between body, mind and spirit. Try a round right now.</p>
+        <div class="tabs" id="btabs"></div><div id="bpanels"></div></div>
+      <div class="card reveal breath" style="background:var(--mist)"><div class="orb" id="orb">Ready</div><p id="bhint" class="small" style="margin-top:26px;text-align:center">Box breathing: 4 counts in, hold, out, hold.</p>
+        <button class="btn btn-main" id="bbtn" onclick="toggleBreath()">Start a round</button></div>
+    </div>
+  </div></section>
+
+  <section class="mist"><div class="wrap grid2">
+    <div class="reveal"><span class="eyebrow">Vibrational healing</span><h2>Sound therapy</h2>
+      <p>In a sound bath you lie still while crystal bowls, gongs and chimes wash over you, easing the mind from alert into deep calm.</p>
+      <div><span class="chip">Reduces stress</span><span class="chip">Better sleep</span><span class="chip">Deeper meditation</span><span class="chip">Emotional release</span><span class="chip">Lower blood pressure</span><span class="chip">Calmer mind</span></div>
+      <p class="small" style="margin-top:18px">A study in the <i>Journal of Evidence-Based Complementary &amp; Alternative Medicine</i> found singing bowl meditation reduced tension, anger, fatigue and low mood. Beginners benefited most.</p></div>
+    <div class="grid2" style="gap:14px;grid-template-columns:1fr">
+      <div class="card reveal"><h3 style="font-size:24px">Tibetan singing bowls</h3><p class="small">Deep, rich tones felt as much as heard, rooted in centuries of Himalayan tradition.</p><details class="more"><summary>Read more</summary><p class="small">Crafted from multi-metal alloys, Tibetan bowls produce deep, rich, resonant tones felt as much as heard. Rooted in centuries of Himalayan tradition, their vibrations realign the body's energy centers and restore harmony between body, mind, and spirit.</p></details></div>
+      <div class="card reveal"><h3 style="font-size:24px">Crystal singing bowls</h3><p class="small">Clear, luminous tones, each tuned to a frequency for focused healing.</p><details class="more"><summary>Read more</summary><p class="small">Made from pure quartz crystal, these bowls produce a clear, luminous tone that resonates with the chakra system. Each bowl is tuned to a specific frequency, making them powerful tools for targeted healing and deep meditation.</p></details></div>
+      <div class="card reveal"><h3 style="font-size:24px">Mantra &amp; chanting</h3><p class="small">From OM to personal affirmations, the voice becomes an instrument of meditation.</p><details class="more"><summary>Read more</summary><p class="small">In yoga philosophy, a mantra is a sacred sound or phrase whose repetition focuses the mind and raises vibrational consciousness. From the primordial OM to intention-specific affirmations, the voice becomes an instrument of meditation and healing.</p></details></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px" class="reveal"><span class="eyebrow">Inner practice</span><h2>Find your still center</h2><p class="lead" style="margin:0 auto">Meditation isn't the absence of thought. It's watching thoughts without being swept away.</p></div>
+    <div class="grid4">
+      <div class="card reveal"><span class="chip">All levels</span><h3 style="font-size:24px">Mindfulness</h3><p class="small" style="margin-top:-4px"><i>Vipassana · present-moment awareness</i></p><p class="small">Notice the breath. When the mind wanders, return. That noticing is the practice.</p>
+        <details class="more"><summary>Read more</summary><p class="small">The foundational meditation practice. You observe the breath, body sensations, and thoughts without attachment or judgment. By coming back to the present again and again, you train the mind to rest in clarity rather than spin in distraction.</p><p class="small"><b>How to begin:</b> Sit comfortably. Close your eyes. Focus on the natural rhythm of your breath. When the mind wanders — and it will — simply notice and return. That noticing is the practice.</p></details><p class="small"><b>10–20 min daily</b></p></div>
+      <div class="card reveal"><span class="chip">Beginner friendly</span><h3 style="font-size:24px">Guided</h3><p class="small" style="margin-top:-4px"><i>Visualization · the inner journey</i></p><p class="small">Let a voice carry you inward. Derek's daily meditations are made for this.</p>
+        <details class="more"><summary>Read more</summary><p class="small">A teacher's voice guides you through imagery, scenarios, or body-based awareness. Ideal for those who find silent sitting difficult, guided meditation builds the bridge between outer instruction and inner stillness — perfect for the 90-Day Challenge daily practice.</p><p class="small"><b>How to begin:</b> Find a comfortable position. Use Derek's daily meditation videos to let a guide carry you inward. Simply listen and follow with an open, relaxed awareness.</p></details><p class="small"><b>5–15 min daily</b></p></div>
+      <div class="card reveal"><span class="chip">All levels</span><h3 style="font-size:24px">Mantra · Japa</h3><p class="small" style="margin-top:-4px"><i>The sacred repetition</i></p><p class="small">Repeat “So Hum” or “Om Shanti” in rhythm with the breath.</p>
+        <details class="more"><summary>Read more</summary><p class="small">Japa meditation uses the silent or audible repetition of a mantra — a sacred word or phrase — to anchor the mind and raise vibrational energy. From the primordial sound of OM to personalized affirmations aligned with your life's intention, mantra becomes the thread of focus.</p><p class="small"><b>How to begin:</b> Choose a mantra — “So Hum” (I am that), “Om Shanti” (I am peace), or a personal affirmation. Repeat silently or aloud in rhythm with the breath for 10–20 minutes.</p></details><p class="small"><b>15–20 min · 108 repetitions</b></p></div>
+      <div class="card reveal"><span class="chip">Accessible to all</span><h3 style="font-size:24px">Yoga Nidra</h3><p class="small" style="margin-top:-4px"><i>Yogic sleep · the state between</i></p><p class="small">Rest awake in savasana while a guide moves your awareness through the body.</p>
+        <details class="more"><summary>Read more</summary><p class="small">Known as “yogic sleep,” yoga nidra guides you into the threshold between waking and sleeping — a profoundly regenerative state that activates the parasympathetic nervous system. One 30-minute session is said to equal 2–3 hours of ordinary rest.</p><p class="small"><b>How to begin:</b> Lie in savasana. A guide leads you through a rotation of awareness across the body. Your only task is to remain awake in stillness and follow without effort.</p></details><p class="small"><b>25–45 min · 3–4× a week</b></p></div>
+    </div>
+    <div class="card reveal" style="margin-top:26px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:var(--mist);border:0"><div style="flex:1;min-width:260px"><h3 style="font-size:26px">90 days of guided meditations</h3><p class="small" style="margin:0">Each day of the 90-Day Challenge includes a meditation aligned with the daily theme and Derek's book, <i>A Life by Design</i>. Find your still center, one intentional day at a time.</p></div><button class="btn btn-main" onclick="startChallenge()">Explore the challenge →</button></div>
+  </div></section>
+
+  <section class="dark"><div class="wrap">
+    <div style="text-align:center;margin-bottom:46px"><span class="eyebrow">Patanjali's Ashtanga</span><h2>The Eight Limbs of yogic living</h2><p style="max-width:640px;margin:0 auto">Not a ladder to climb but a garden to tend: eight practices, each enriching the others.</p></div>
+    <div class="limbs" id="limbs"></div>
+  </div></section>
+
+  <section><div class="wrap"><div class="cta-band reveal"><h2>Ready to build your practice?</h2><p>90 daily workouts, 4 settings, a guided meditation every day. All levels welcome.</p><button class="btn" onclick="startChallenge()">Begin the 90-Day Challenge →</button></div></div></section>
+</div>
+
+<!-- ============ COMING SOON (workouts / retreat / store) ============ -->
+<div class="page" id="p-workouts"><div class="page-hero" style="min-height:76vh;display:flex;align-items:center"><div class="wrap"><span class="eyebrow">Coming soon</span><h1>Full workouts</h1><p>Longer sessions for a deeper practice: guest instructors, special focuses and advanced techniques for every level.</p><div class="btns" style="margin-top:28px"><a class="btn btn-main" href="#/contact?i=Full%20Workouts">Tell me when it's ready</a><a class="btn btn-ghost" href="#/challenge">Start the challenge meanwhile</a></div></div></div></div>
+<div class="page" id="p-retreat"><div class="page-hero" style="min-height:76vh;display:flex;align-items:center"><div class="wrap"><span class="eyebrow">Coming soon</span><h1>Yogi retreats with Derek</h1><p>Immersive days of practice, breath and stillness, away from everyday noise.</p><div class="btns" style="margin-top:28px"><a class="btn btn-main" href="#/contact?i=Retreats">Register your interest</a><a class="btn btn-ghost" href="#/lifestyle">Explore the lifestyle</a></div></div></div></div>
+<div class="page" id="p-store"><div class="page-hero" style="min-height:76vh;display:flex;align-items:center"><div class="wrap"><span class="eyebrow">Coming soon</span><h1>The store</h1><p>Yoga apparel, accessories and Derek's book, <i>A Life by Design</i>.</p><div class="btns" style="margin-top:28px"><a class="btn btn-main" href="https://www.amazon.com/dp/B0FYHVR348" target="_blank" rel="noopener">Get the book now ↗</a><a class="btn btn-ghost" href="#/contact">Ask a question</a></div></div></div></div>
+
+<!-- ============ CONTACT ============ -->
+<div class="page" id="p-contact">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">Let's connect</span><h1>Begin your journey today</h1><p>Ready to start, or have a question? We're here to guide you.</p></div></div>
+  <section><div class="wrap grid2" style="align-items:start">
+    <div class="card" style="padding:40px">
+      <h3>Send us a message</h3><p class="small">We usually reply within 24 hours.</p>
+      <form class="form" id="cform" onsubmit="return sendForm(event)">
+        <div><label for="fn">Full name</label><input id="fn" required maxlength="200" autocomplete="name"></div>
+        <div class="grid2" style="gap:16px"><div><label for="em">Email</label><input id="em" type="email" required maxlength="254" autocomplete="email"></div><div><label for="ph">Phone <span class="small">(optional)</span></label><input id="ph" type="tel" maxlength="40" autocomplete="tel"></div></div>
+        <div><label>I'm interested in</label><div class="pick" id="pick"></div></div>
+        <div><label for="msg">Message <span class="small">(optional)</span></label><textarea id="msg" rows="4" maxlength="5000"></textarea></div>
+        <button class="btn btn-main" type="submit" style="justify-content:center">Send message</button>
+        <div class="ok" id="ok">Thank you! Your message is on its way. (Preview only: nothing was sent.)</div>
+      </form>
+    </div>
+    <div>
+      <span class="eyebrow">Get in touch</span><h2>We'd love to hear from you</h2>
+      <p>Email us at <a href="mailto:everydayyogijourney@gmail.com">everydayyogijourney@gmail.com</a></p>
+      <div class="social" style="margin:18px 0 40px"><a href="https://www.instagram.com/everydayyogi_journey/" target="_blank" rel="noopener" style="color:var(--navy);border-color:var(--line)">IG</a><a href="https://www.facebook.com/profile.php?id=61585984402366" target="_blank" rel="noopener" style="color:var(--navy);border-color:var(--line)">FB</a><a href="https://www.tiktok.com/@everydayyogijourney" target="_blank" rel="noopener" style="color:var(--navy);border-color:var(--line)">TT</a></div>
+      <h3>Common questions</h3>
+      <details class="faq"><summary>How do I start the 90-Day Challenge?</summary><p>Open the Video Library and press Day 1. Everything is free and ready straight away.</p></details>
+      <details class="faq"><summary>What equipment do I need?</summary><p>Just a yoga mat and comfortable clothing. Props are optional.</p></details>
+      <details class="faq"><summary>Can beginners join?</summary><p>Absolutely. Every session includes modifications for all levels.</p></details>
+      <details class="faq"><summary>How long are the workouts?</summary><p>Most daily practices run about 10 to 25 minutes, including the closing meditation.</p></details>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ DISCLAIMER ============ -->
+<div class="page" id="p-disclaimer">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">Legal</span><h1>Medical &amp; liability disclaimer</h1><p>Please read carefully before taking part.</p></div></div>
+  <section><div class="wrap legal">__DISCLAIMER__</div></section>
+</div>
+<div class="page" id="p-privacy"><div class="page-hero"><div class="wrap"><span class="eyebrow">Legal</span><h1>Privacy policy</h1></div></div><section><div class="wrap legal"><p><i>Text to come. The current site has no privacy policy page (the link shows "page not found").</i></p></div></section></div>
+<div class="page" id="p-terms"><div class="page-hero"><div class="wrap"><span class="eyebrow">Legal</span><h1>Terms of service</h1></div></div><section><div class="wrap legal"><p><i>Text to come. The current site has no terms page (the link shows "page not found").</i></p></div></section></div>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#/"><img src="__IMG_LOGO__" alt=""><span>Everyday Yogi Journey</span></a><p style="margin-top:16px;max-width:300px">Transform your practice, elevate your life.</p>
+      <div class="social"><a href="https://www.instagram.com/everydayyogi_journey/" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://www.facebook.com/profile.php?id=61585984402366" target="_blank" rel="noopener" aria-label="Facebook">FB</a><a href="https://www.tiktok.com/@everydayyogijourney" target="_blank" rel="noopener" aria-label="TikTok">TT</a></div></div>
+    <div><h5>Practice</h5><a href="#/challenge">90-Day Challenge</a><a href="#/library">Video Library</a><a href="#/workouts">Full Workouts</a><a href="#/lifestyle">Yogi Lifestyle</a></div>
+    <div><h5>Experience</h5><a href="#/retreat">Retreats</a><a href="#/store">Store</a><a href="#/contact">Contact</a><a href="https://www.amazon.com/dp/B0FYHVR348" target="_blank" rel="noopener">A Life by Design ↗</a></div>
+    <div><h5>Legal</h5><a href="#/disclaimer">Medical Disclaimer</a><a href="#/terms">Terms of Service</a><a href="#/privacy">Privacy Policy</a></div>
+  </div>
+  <div class="copy"><span>© <span id="yr"></span> Everyday Yogi Journey. All rights reserved.</span><span>Made with intention.</span></div>
+</div></footer>
+
+<!-- video modal -->
+<div class="modal" id="vm" role="dialog" aria-modal="true" aria-label="Video"><div class="mbox">
+  <button class="x" onclick="closeV()" aria-label="Close video">×</button>
+  <div class="mhead" id="mhead"></div>
+  <div class="player" id="player"></div>
+  <div class="minfo">
+    <div class="day" style="font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:600" id="mday"></div>
+    <h3 id="mtitle" style="margin:4px 0 6px"></h3><div class="small" id="mmeta"></div>
+    <div class="envs" id="envs"></div>
+    <div class="mrow"><label class="small" style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="mdone" style="width:18px;height:18px;accent-color:var(--teal)"> I finished this practice</label>
+      <div class="btns"><button class="btn btn-line" style="padding:10px 18px" onclick="step(-1)">← Previous</button><button class="btn btn-main" style="padding:10px 18px" onclick="step(1)">Next day →</button></div></div>
+  </div></div></div>
+
+<!-- disclaimer gate -->
+<div class="modal" id="dm" role="dialog" aria-modal="true" aria-label="Medical disclaimer"><div class="mbox disc">
+  <h3>Before you begin</h3>
+  <p class="small">This program is for education and information only. It isn't medical advice. Yoga involves physical movement and carries risk: listen to your body and stop if anything hurts or feels wrong. Check with your doctor first, especially if you have an injury or medical condition, or are pregnant. Everyday Yogi Journey and its instructors aren't liable for any injury from taking part.</p>
+  <label><input type="checkbox" id="dok"><span>I have read and agree to the <a href="#/disclaimer" onclick="closeM('dm')">medical disclaimer</a> and accept the risks of physical exercise.</span></label>
+  <div class="btns"><button class="btn btn-main" onclick="acceptD()">Continue to the videos</button><button class="btn btn-line" onclick="closeM('dm')">Cancel</button></div>
+</div></div>
+
+<script>
+const VIDEOS = __VIDEOS__;
+const CHAPTERS = __CHAPTERS__;
+const IMGFALL = id => id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : "";
+const ENVS = [["beach","🌊 Beach"],["meadow","🌿 Meadow"],["waterfall","💧 Waterfall"],["kaleidoscope","✨ Kaleidoscope"]];
+const $ = s => document.querySelector(s);
+const store = { get(k,d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d }catch{ return d } }, set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)) }catch{} } };
+let done = new Set(store.get("eyj_done",[])), cur = 0, env = store.get("eyj_env","beach"), pendingOpen = null;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pretty = s => s ? s.replace(/-/g," ").replace(/^./, c => c.toUpperCase()) : "";
+const chName = c => { const n = parseInt(String(c).replace(/\D/g,"")); return CHAPTERS[n-1] ? `Chapter ${n}: ${CHAPTERS[n-1]}` : c; };
+const hasVideo = v => ENVS.some(([e]) => v.yt[e]);
+const mins = d => { const m = /^(\d+):(\d+)$/.exec(d || ""); return m ? Math.max(1, Math.round(+m[1] + +m[2] / 60)) : ""; };
+// The same video under two settings (days 6 and 21 on the live site): keep only the first.
+VIDEOS.forEach(v => { const seen = new Set(); ENVS.forEach(([e]) => { const id = v.yt[e]; if (id && seen.has(id)) v.yt[e] = null; else if (id) seen.add(id); }); });
+const AVAIL = VIDEOS.filter(hasVideo).length;
+
+/* router */
+function route(){
+  const [path, qs] = (location.hash.replace(/^#\/?/,"") || "").split("?");
+  const p = document.getElementById("p-" + (path || "home")) ? (path || "home") : "home";
+  document.querySelectorAll(".page").forEach(x => x.classList.toggle("on", x.id === "p-" + p));
+  document.querySelectorAll(".menu a[data-p]").forEach(a => a.classList.toggle("on", a.dataset.p === p));
+  $("#nav").classList.toggle("over", true); menu(false); window.scrollTo(0,0); onScroll();
+  if (p === "library") renderLib();
+  if (p === "contact" && qs) { const i = new URLSearchParams(qs).get("i"); if (i) { picked.add(i); renderPick(); } }
+  observe();
+}
+function menu(o){ $("#menu").classList.toggle("open", o); $("#burger").setAttribute("aria-expanded", o ? "true" : "false"); document.body.style.overflow = o ? "hidden" : (document.querySelector(".modal.on") ? "hidden" : ""); }
+function onScroll(){ const s = window.scrollY > 40; $("#nav").classList.toggle("solid", s); $("#nav").classList.toggle("over", !s); }
+addEventListener("scroll", onScroll, {passive:true}); addEventListener("hashchange", route);
+function observe(){ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll(".page.on .reveal:not(.in)").forEach(el => io.observe(el)); }
+
+/* library */
+function fillSelect(id, label, vals){ $(id).innerHTML = `<option value="">${label}</option>` + vals.map(v => `<option value="${esc(v[0])}">${esc(v[1])}</option>`).join(""); }
+fillSelect("#fch","All chapters", [...new Set(VIDEOS.map(v => v.chapter))].sort((a,b)=>parseInt(a.replace(/\D/g,""))-parseInt(b.replace(/\D/g,""))).map(c => [c, chName(c)]));
+fillSelect("#fty","All types", [...new Set(VIDEOS.map(v => v.type))].sort().map(t => [t,t]));
+fillSelect("#flv","All levels", [...new Set(VIDEOS.map(v => v.level))].sort().map(t => [t,t]));
+["#q","#fch","#fty","#flv","#fst"].forEach(id => $(id).addEventListener("input", renderLib));
+function renderLib(){
+  const q = $("#q").value.trim().toLowerCase(), ch = $("#fch").value, ty = $("#fty").value, lv = $("#flv").value, st = $("#fst").value;
+  const list = VIDEOS.filter(v => (!ch || v.chapter === ch) && (!ty || v.type === ty) && (!lv || v.level === lv) &&
+    (!st || (st === "done") === done.has(v.day)) && (!q || `${v.title} ${v.intent} ${chName(v.chapter)}`.toLowerCase().includes(q)));
+  $("#count").textContent = `${list.length} of 90`;
+  $("#vgrid").innerHTML = list.length ? list.map(v => { const first = ENVS.map(([e]) => v.yt[e]).find(Boolean);
+    return `<button class="vcard" onclick="openV(${v.day})"><div class="vthumb"><img loading="lazy" alt="" src="${esc(v.thumb || IMGFALL(first))}" onerror="this.onerror=null;this.src='${IMGFALL(first)}'">
+      ${hasVideo(v) ? `<span class="dur">${mins(v.duration)} min</span>` : ""}${done.has(v.day) ? '<span class="done">✓ Done</span>' : ""}${hasVideo(v) ? "" : '<span class="soon">Video coming soon</span>'}</div>
+      <div class="vbody"><div class="day">Day ${v.day}</div><h4>${esc(v.title)}</h4><div class="tags">${esc(v.type)} · ${esc(v.level)}</div></div></button>`; }).join("")
+    : `<div class="empty">No practices match. <a href="#" onclick="clearF();return false">Clear filters</a></div>`;
+  const n = VIDEOS.filter(v => hasVideo(v) && done.has(v.day)).length, pct = Math.round(n / AVAIL * 100);
+  $("#ring").textContent = pct + "%"; $("#ring").style.background = `conic-gradient(var(--aqua) ${pct}%, var(--mist) 0)`;
+  $("#donecount").textContent = `${n} of ${AVAIL} days done`;
+  const nx = VIDEOS.find(v => hasVideo(v) && !done.has(v.day)); $("#nextbtn").textContent = nx ? `Continue: Day ${nx.day} →` : "All done! 🎉";
+}
+function clearF(){ ["#q","#fch","#fty","#flv","#fst"].forEach(id => $(id).value = ""); renderLib(); }
+function openNext(){ const nx = VIDEOS.find(v => hasVideo(v) && !done.has(v.day)); if (nx) openV(nx.day); }
+let opener = null;
+function openM(id, focusSel){ if (!document.querySelector(".modal.on")) opener = document.activeElement; $("#" + id).classList.add("on"); document.body.style.overflow = "hidden"; setTimeout(() => $(focusSel).focus(), 30); }
+function closeM(id){ $("#" + id).classList.remove("on"); if (!document.querySelector(".modal.on")) { document.body.style.overflow = ""; if (opener && document.contains(opener)) opener.focus(); opener = null; } }
+addEventListener("keydown", e => { const m = document.querySelector(".modal.on"); if (!m || e.key !== "Tab") return;
+  const f = [...m.querySelectorAll("button:not([disabled]),a[href],input,iframe")].filter(x => x.offsetParent !== null); if (!f.length) return;
+  const a = f[0], z = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+  else if (!m.contains(document.activeElement)) { e.preventDefault(); a.focus(); } });
+function gate(fn){ if (store.get("eyj_disclaimer", false)) return fn(); pendingOpen = fn; $("#dok").checked = false; openM("dm", "#dok"); }
+function acceptD(){ if (!$("#dok").checked) { $("#dok").focus(); $("#dok").parentElement.style.color = "var(--coral)"; return; } store.set("eyj_disclaimer", true); $("#dm").classList.remove("on"); const f = pendingOpen; pendingOpen = null; f && f(); }
+function startChallenge(){ gate(() => { location.hash = "#/library"; }); }
+function openV(day){ gate(() => { cur = VIDEOS.findIndex(v => v.day === day); showV(); openM("vm", "#vm .x"); }); }
+function showV(){
+  const v = VIDEOS[cur]; if (!v.yt[env]) env = (ENVS.find(([e]) => v.yt[e]) || ["beach"])[0];
+  const id = v.yt[env];
+  $("#player").innerHTML = id ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?rel=0&modestbranding=1" title="${esc(v.title)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+    : `<div class="none"><div><div style="font-family:var(--serif);font-size:30px">Coming soon</div><p>This day's video is on its way.</p></div></div>`;
+  $("#mday").textContent = `Day ${v.day} of 90 · ${chName(v.chapter)}`; $("#mtitle").textContent = v.title;
+  $("#mhead").textContent = `Day ${v.day}: ${v.title}`;
+  $("#mmeta").textContent = `${v.type} · ${v.level}` + (id ? ` · ${mins(v.duration)} min` : "") + (v.intent ? ` · Intention: ${pretty(v.intent)}` : "");
+  $("#envs").innerHTML = ENVS.map(([e,l]) => `<button class="${e === env && v.yt[e] ? "on" : ""}" ${v.yt[e] ? "" : "disabled"} onclick="setEnv('${e}')">${l}</button>`).join("");
+  $("#mdone").checked = done.has(v.day);
+}
+function setEnv(e){ env = e; store.set("eyj_env", e); showV(); }
+function step(d){ let i = cur + d; while (i >= 0 && i < VIDEOS.length && !hasVideo(VIDEOS[i])) i += d; if (i >= 0 && i < VIDEOS.length) { cur = i; showV(); } }
+function closeV(){ $("#player").innerHTML = ""; const o = opener; closeM("vm"); renderLib(); if (o && o.matches && o.matches(".vcard")) { const d = o.getAttribute("onclick"); const n = document.querySelector(`.vcard[onclick="${d}"]`); n && n.focus(); } }
+$("#mdone").addEventListener("change", e => { const d = VIDEOS[cur].day; e.target.checked ? done.add(d) : done.delete(d); store.set("eyj_done", [...done]); });
+document.querySelectorAll(".modal").forEach(m => m.addEventListener("click", e => { if (e.target === m) { m.id === "vm" ? closeV() : closeM(m.id); } }));
+addEventListener("keydown", e => { if (e.key === "Escape") { if ($("#vm").classList.contains("on")) closeV(); if ($("#dm").classList.contains("on")) closeM("dm"); menu(false); } });
+
+/* breathwork */
+const BREATHS = [
+  ["Box breathing","Sama Vritti","Inhale for 4. Hold for 4. Exhale for 4. Hold empty for 4. Repeat 4 to 6 times.","Focus · Grounding · Anxiety relief"],
+  ["Ocean breath","Ujjayi","Breathe through the nose with a slight narrowing at the back of the throat, like fogging a mirror. Listen for a soft ocean sound.","Focus · Warmth · Calm"],
+  ["Alternate nostril","Nadi Shodhana","Close the right nostril, inhale left. Close the left, exhale right. Inhale right, close it, exhale left. That's one round. Do 5 to 10.","Balance · Clarity · Stress relief"],
+  ["Breath of fire","Kapalabhati","Sit tall and inhale deeply. Then pump short, sharp exhales through the nose; let each inhale happen by itself. Start with 30.","Energy · Clearing · Awakening"]];
+$("#btabs").innerHTML = BREATHS.map((b,i) => `<button class="${i ? "" : "on"}" onclick="btab(${i})">${b[0]}</button>`).join("");
+$("#bpanels").innerHTML = BREATHS.map((b,i) => `<div class="panel ${i ? "" : "on"}"><p style="font-family:var(--serif);font-size:22px;color:var(--teal);margin:0">${b[1]}</p><p>${b[2]}</p><p class="small">${b[3]}</p></div>`).join("");
+function btab(i){ document.querySelectorAll("#btabs button").forEach((b,j) => b.classList.toggle("on", i === j)); document.querySelectorAll("#bpanels .panel").forEach((p,j) => p.classList.toggle("on", i === j)); }
+let bt = null;
+function toggleBreath(){
+  if (bt) { clearTimeout(bt); bt = null; $("#orb").textContent = "Ready"; $("#orb").classList.remove("big"); $("#bbtn").textContent = "Start a round"; return; }
+  $("#bbtn").textContent = "Stop"; const ph = [["Breathe in",true],["Hold",true],["Breathe out",false],["Hold",false]]; let i = 0, n = 0;
+  const go = () => { const [t,b] = ph[i % 4]; $("#orb").textContent = t; $("#orb").classList.toggle("big", b); i++; if (i % 4 === 0) n++; if (n >= 4) { bt = setTimeout(() => { bt = null; $("#orb").textContent = "Well done"; $("#orb").classList.remove("big"); $("#bbtn").textContent = "Another round"; }, 4000); return; } bt = setTimeout(go, 4000); };
+  go();
+}
+
+/* eight limbs */
+const LIMBS = [["Yama","Ethical disciplines","Non-harm, truthfulness, non-stealing, moderation, non-possessiveness."],["Niyama","Personal observances","Purity, contentment, discipline, self-study, surrender."],["Asana","Physical postures","Strengthens the body and creates the ease to sit in stillness."],["Pranayama","Breath extension","Regulating life force, the bridge from outer to inner practice."],["Pratyahara","Sense withdrawal","Turning attention inward: the first threshold of meditation."],["Dharana","Concentration","Holding the mind steady on a single point."],["Dhyana","Meditation","An effortless, unbroken flow of awareness."],["Samadhi","Union","Complete absorption. Not a destination but a homecoming."]];
+$("#limbs").innerHTML = LIMBS.map((l,i) => `<div class="limb"><b>${i+1}</b><h4>${l[0]}</h4><small>${l[1]}</small><p>${l[2]}</p></div>`).join("");
+
+/* contact form (preview only) */
+const INTERESTS = ["90-Day Challenge","Full Workouts","Yogi Lifestyle","Retreats","General question"]; const picked = new Set();
+function renderPick(){ $("#pick").innerHTML = INTERESTS.map(i => `<button type="button" class="${picked.has(i) ? "on" : ""}" onclick="tg('${i}')">${i}</button>`).join(""); }
+function tg(i){ picked.has(i) ? picked.delete(i) : picked.add(i); renderPick(); }
+function sendForm(e){ e.preventDefault(); $("#ok").style.display = "block"; return false; }
+renderPick();
+$("#yr").textContent = new Date().getFullYear();
+route();
+</script>
+</body>
+</html>

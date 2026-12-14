@@ -1,0 +1,66 @@
+{
+  "name": "Everyday Yogi Journey",
+  "tagline": "Transform your practice, elevate your life.",
+  "menuOpen": "Open menu",
+  "menuClose": "Close menu",
+  "skip": "Skip to content",
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "90-Day Challenge", "href": "/90-day-challenge" },
+    { "label": "Video Library", "href": "/challenge-videos" },
+    { "label": "Yogi Lifestyle", "href": "/yogi-lifestyle" },
+    { "label": "Full Workouts", "href": "/full-workouts" },
+    { "label": "Retreats", "href": "/retreat" },
+    { "label": "Store", "href": "/store" }
+  ],
+  "navCta": { "label": "Contact", "href": "/contact" },
+  "footer": {
+    "columns": [
+      { "heading": "Practice", "links": [
+        { "label": "90-Day Challenge", "href": "/90-day-challenge" },
+        { "label": "Video Library", "href": "/challenge-videos" },
+        { "label": "Full Workouts", "href": "/full-workouts" },
+        { "label": "Yogi Lifestyle", "href": "/yogi-lifestyle" }
+      ] },
+      { "heading": "Experience", "links": [
+        { "label": "Retreats", "href": "/retreat" },
+        { "label": "Store", "href": "/store" },
+        { "label": "Contact", "href": "/contact" },
+        { "label": "A Life by Design ↗", "href": "link:amazon" }
+      ] },
+      { "heading": "Legal", "links": [
+        { "label": "Medical Disclaimer", "href": "/disclaimer" },
+        { "label": "Terms of Service", "href": "/terms" },
+        { "label": "Privacy Policy", "href": "/privacy" }
+      ] }
+    ],
+    "copyright": "Everyday Yogi Journey. All rights reserved.",
+    "note": "Made with intention."
+  },
+  "links": {
+    "amazon": "https://www.amazon.com/dp/B0FYHVR348",
+    "email": "mailto:everydayyogijourney@gmail.com",
+    "instagram": "https://www.instagram.com/everydayyogi_journey/",
+    "facebook": "https://www.facebook.com/profile.php?id=61585984402366",
+    "tiktok": "https://www.tiktok.com/@everydayyogijourney"
+  },
+  "email": "everydayyogijourney@gmail.com",
+  "socials": [
+    { "name": "Instagram", "short": "IG", "link": "instagram" },
+    { "name": "Facebook", "short": "FB", "link": "facebook" },
+    { "name": "TikTok", "short": "TT", "link": "tiktok" }
+  ],
+  "gate": {
+    "heading": "Before you begin",
+    "text": "This program is for education and information only. It isn't medical advice. Yoga involves physical movement and carries risk: listen to your body and stop if anything hurts or feels wrong. Check with your doctor first, especially if you have an injury or medical condition, or are pregnant. Everyday Yogi Journey and its instructors aren't liable for any injury from taking part.",
+    "agree": "I have read and agree to the [medical disclaimer](/disclaimer) and accept the risks of physical exercise.",
+    "continue": "Continue to the videos",
+    "cancel": "Cancel"
+  },
+  "notFound": {
+    "seo": { "title": "Page not found | Everyday Yogi Journey", "description": "This page doesn't exist. Head back home or start the free 90-Day Challenge." },
+    "heading": "This page wandered off",
+    "text": "The page you're looking for isn't here. Take a breath, then head back home.",
+    "cta": { "label": "Back to home →", "href": "/" }
+  }
+}

@@ -1,0 +1,86 @@
+---
+// The video library: all 90 days rendered here (crawlable, works without JS as links to YouTube);
+// src/scripts/library.ts adds filters, progress, the player pop-up and the disclaimer gate.
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import { getSiteData, pageData } from "../lib/site";
+import { thumbs } from "../lib/images";
+import { getDays, firstId, hasVideo, minutes, fill, pretty } from "../lib/videos";
+const site = await getSiteData();
+const L = site.links as Record<string, string>;
+const p = await pageData("library", "library");
+const days = await getDays();
+const chName = (n: number) => `Chapter ${n}: ${p.chapters[n - 1]}`;
+const avail = days.filter(hasVideo).length;
+const next = days.find(hasVideo);
+const uniq = (a: string[]) => [...new Set(a)].sort();
+// what the script needs (no HTML): kept small
+const data = {
+  days: days.map((d) => ({ day: d.day, title: d.title, ch: d.chapter, type: d.type, level: d.level, min: hasVideo(d) ? minutes(d.duration) : null, intent: pretty(d.intent), yt: d.yt })),
+  chapters: p.chapters, envs: p.envs, t: { progress: p.progress, filters: p.filters, modal: p.modal, card: p.card },
+};
+const json = JSON.stringify(data).replace(/</g, "\\u003c");
+---
+<Layout title={p.seo.title} description={p.seo.description}>
+  <PageHero hero={p.hero} links={L} style="padding-bottom:70px" />
+  <section style="padding-top:40px"><div class="wrap">
+    <div class="lib-top">
+      <div class="progress"><div class="ring" id="ring" aria-hidden="true">0%</div><div><b id="donecount" aria-live="polite">{fill(p.progress.of, { n: 0, total: avail })}</b><div class="small">{p.progress.saved}</div></div></div>
+      <button class="btn btn-main" type="button" id="nextbtn">{next ? fill(p.progress.continue, { day: next.day }) : p.progress.allDone}</button>
+    </div>
+    <div class="filters" role="search">
+      <input type="search" id="q" placeholder={p.filters.search} aria-label={p.filters.search} />
+      <select id="fch" aria-label={p.filters.chapters}><option value="">{p.filters.chapters}</option>{p.chapters.map((c: string, i: number) => <option value={i + 1}>{chName(i + 1)}</option>)}</select>
+      <select id="fty" aria-label={p.filters.types}><option value="">{p.filters.types}</option>{uniq(days.map((d) => d.type)).map((t) => <option value={t}>{t}</option>)}</select>
+      <select id="flv" aria-label={p.filters.levels}><option value="">{p.filters.levels}</option>{uniq(days.map((d) => d.level)).map((t) => <option value={t}>{t}</option>)}</select>
+      <select id="fst" aria-label={p.filters.all}><option value="">{p.filters.all}</option><option value="todo">{p.filters.todo}</option><option value="done">{p.filters.done}</option></select>
+      <span class="count" id="count" aria-live="polite">{fill(p.filters.count, { n: days.length, total: days.length })}</span>
+    </div>
+    <div class="vgrid" id="vgrid">
+      {days.map((d) => {
+        const id = firstId(d), mins = hasVideo(d) ? minutes(d.duration) : null, th = thumbs[d.day];
+        const inner = (
+          <Fragment>
+            <div class="vthumb">
+              {th ? <Image src={th} alt="" widths={[320, 640]} sizes="(max-width: 600px) 50vw, 280px" loading="lazy" decoding="async" />
+                  : id && <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />}
+              {mins && <span class="dur">{mins} {p.card.min}</span>}
+              <span class="done" hidden>{p.card.done}</span>
+              {!id && <span class="soon">{p.card.soon}</span>}
+            </div>
+            <div class="vbody"><div class="day">{fill(p.card.day, { day: d.day })}</div><h2>{d.title}</h2><div class="tags">{d.type} · {d.level}</div></div>
+          </Fragment>
+        );
+        return id
+          ? <a class="vcard" href={`https://www.youtube.com/watch?v=${id}`} data-day={d.day}>{inner}</a>
+          : <button class="vcard" type="button" data-day={d.day}>{inner}</button>;
+      })}
+      <div class="empty" id="empty" hidden>{p.filters.none} <button type="button" class="linkbtn" id="clearf">{p.filters.clear}</button></div>
+    </div>
+  </div></section>
+
+  <div class="modal" id="vm" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="mbox">
+    <button class="x" type="button" aria-label={p.modal.close}>×</button>
+    <div class="mhead" id="mhead" aria-hidden="true"></div>
+    <div class="player" id="player"></div>
+    <div class="minfo">
+      <div class="mday" id="mday"></div>
+      <h2 id="mtitle" style="margin:4px 0 6px;font-size:28px"></h2><div class="small" id="mmeta"></div>
+      <div class="envs" id="envs">{p.envs.map((e: any) => <button type="button" data-env={e.env} aria-pressed="false">{e.label}</button>)}</div>
+      <div class="mrow"><label class="small" style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="mdone" style="width:18px;height:18px;accent-color:var(--teal)" /> {p.modal.finished}</label>
+        <div class="btns"><button class="btn btn-line" type="button" style="padding:10px 18px" id="mprev">{p.modal.previous}</button><button class="btn btn-main" type="button" style="padding:10px 18px" id="mnext">{p.modal.next}</button></div></div>
+    </div>
+  </div></div>
+
+  <script type="application/json" id="vdata" set:html={json} />
+  <script>
+    import "../scripts/library";
+  </script>
+</Layout>
+
+<style is:global>
+  .mday{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-ink);font-weight:600}
+  .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--teal);text-decoration:underline;cursor:pointer}
+  .vcard{width:100%}
+</style>
